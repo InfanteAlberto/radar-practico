@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f1115">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="radar-practico-logo.jpg">
+  <link rel="apple-touch-icon" href="radar-practico-logo.jpg">
+  <title>Radar Práctico · Agenda de Publicación</title>
+  <style>
+    :root { --bg:#0f1115; --card:#171c26; --bd:#273042; --txt:#f8fafc; --muted:#94a3b8; --acc:#f97316; --cyan:#38bdf8; --ok:#22c55e; --draft:#eab308; --err:#ef4444; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--txt); padding:16px 14px 48px; }
+    .wrap { max-width:620px; margin:0 auto; }
+    header { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:14px; }
+    .brand { display:flex; align-items:center; gap:10px; }
+    .brand img { width:42px; height:42px; border-radius:12px; border:1.5px solid var(--bd); }
+    .brand h1 { margin:0; font-size:1.1rem; line-height:1.2; }
+    .brand small { color:var(--muted); font-size:0.78rem; display:block; }
+    button.ref { background:var(--card); color:var(--txt); border:1px solid var(--bd); border-radius:10px; padding:8px 12px; font-weight:600; cursor:pointer; }
+    button.ref:active { opacity:0.7; }
+    .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-bottom:16px; }
+    .stat { background:var(--card); border:1px solid var(--bd); border-radius:12px; padding:10px; text-align:center; }
+    .stat strong { display:block; font-size:1.25rem; }
+    .stat span { font-size:0.72rem; color:var(--muted); text-transform:uppercase; letter-spacing:0.6px; }
+    .apk-box { background:linear-gradient(135deg,#182232,#171c26); border:1px solid #2b415e; border-radius:14px; padding:12px 14px; margin-bottom:18px; display:flex; align-items:center; justify-content:space-between; gap:12px; }
+    .apk-box div { font-size:0.84rem; color:#cbd5e1; }
+    .apk-box strong { color:var(--cyan); display:block; font-size:0.92rem; margin-bottom:2px; }
+    .apk-btn { background:var(--acc); color:#0f1115; text-decoration:none; font-weight:800; font-size:0.82rem; padding:9px 12px; border-radius:10px; white-space:nowrap; }
+    h2 { font-size:0.85rem; text-transform:uppercase; letter-spacing:1px; color:var(--cyan); margin:18px 0 8px; display:flex; justify-content:space-between; align-items:center; }
+    h2 span { color:var(--muted); font-weight:500; font-size:0.76rem; text-transform:none; letter-spacing:0; }
+    .card { background:var(--card); border:1px solid var(--bd); border-radius:14px; padding:13px; margin-bottom:10px; }
+    .v-title { font-weight:700; font-size:0.96rem; margin-bottom:4px; line-height:1.35; }
+    .v-meta { font-size:0.75rem; color:var(--muted); margin-bottom:9px; }
+    .plats { display:grid; grid-template-columns:repeat(3,1fr); gap:6px; }
+    .plat { background:#11151d; border:1px solid var(--bd); border-radius:10px; padding:7px 8px; font-size:0.74rem; text-decoration:none; color:var(--txt); display:block; }
+    .plat .top { display:flex; justify-content:space-between; color:var(--muted); font-weight:700; margin-bottom:3px; }
+    .st-PUBLICADO { color:var(--ok); font-weight:700; }
+    .st-BORRADOR { color:var(--draft); font-weight:700; }
+    .st-PENDIENTE { color:var(--cyan); font-weight:700; }
+    .st-ERROR { color:var(--err); font-weight:700; }
+    .empty { background:var(--card); border:1px dashed var(--bd); border-radius:12px; padding:14px; color:var(--muted); font-size:0.86rem; text-align:center; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <img src="radar-practico-logo.jpg" alt="Radar Práctico">
+      <div>
+        <h1>Radar Práctico</h1>
+        <small id="syncInfo">Cargando agenda…</small>
+      </div>
+    </div>
+    <button class="ref" onclick="loadAgenda()">↻ Actualizar</button>
+  </header>
+
+  <div class="stats">
+    <div class="stat"><strong id="cPub" style="color:var(--ok)">-</strong><span>Publicados</span></div>
+    <div class="stat"><strong id="cBor" style="color:var(--draft)">-</strong><span>Borradores</span></div>
+    <div class="stat"><strong id="cPen" style="color:var(--cyan)">-</strong><span>Pendientes</span></div>
+  </div>
+
+  <div class="apk-box">
+    <div>
+      <strong>Widget nativo para Android</strong>
+      Instala el APK y agrega el widget en tu pantalla de inicio.
+    </div>
+    <a class="apk-btn" href="RadarPractico-Widget.apk" download>Descargar Widget</a>
+  </div>
+
+  <h2>Hoy <span id="lblHoy"></span></h2>
+  <div id="secHoy"></div>
+
+  <h2>Mañana <span id="lblManana"></span></h2>
+  <div id="secManana"></div>
+
+  <h2>Próximos envíos <span>(siguientes días)</span></h2>
+  <div id="secProx"></div>
+</div>
+
+<script>
+const VET_OFFSET_MS = -4 * 3600 * 1000;
+function vetDateStr(deltaDays = 0) {
+  const d = new Date(Date.now() + VET_OFFSET_MS + deltaDays * 86400 * 1000);
+  return d.toISOString().slice(0, 10);
+}
+function badge(st) {
+  if (st === 'PUBLICADO') return '✅ PUBLICADO';
+  if (st === 'BORRADOR') return '📥 BORRADOR';
+  if (st === 'ERROR') return '❌ ERROR';
+  return '⏳ PENDIENTE';
+}
+function platBox(label, p) {
+  const st = p?.status || 'PENDIENTE';
+  const cls = 'st-' + st;
+  const tag = p?.url ? 'a' : 'div';
+  const href = p?.url ? `href="${p.url}" target="_blank" rel="noopener"` : '';
+  return `<${tag} class="plat" ${href}><div class="top"><span>${label}</span><span>${p?.hora || ''}</span></div><div class="${cls}">${badge(st)}</div></${tag}>`;
+}
+function renderItems(items) {
+  return items.map(it => `
+    <div class="card">
+      <div class="v-title">#${it.orden} · ${it.titulo}</div>
+      <div class="v-meta">${it.dia} ${it.fecha} · <code>${it.slug}</code> · ${it.pilar}</div>
+      <div class="plats">
+        ${platBox('IG', it.platforms.instagram)}
+        ${platBox('YT', it.platforms.youtube)}
+        ${platBox('TT', it.platforms.tiktok)}
+      </div>
+    </div>
+  `).join('');
+}
+async function loadAgenda() {
+  try {
+    const res = await fetch('./agenda.json?t=' + Date.now(), { cache: 'no-store' });
+    const data = await res.json();
+    const hoy = vetDateStr(0);
+    const manana = vetDateStr(1);
+
+    document.getElementById('syncInfo').textContent = 'Actualizado: ' + (data.updated_at || '').replace('T', ' ').slice(0, 16) + ' (UTC-4)';
+    document.getElementById('cPub').textContent = data.summary?.PUBLICADO ?? 0;
+    document.getElementById('cBor').textContent = data.summary?.BORRADOR ?? 0;
+    document.getElementById('cPen').textContent = data.summary?.PENDIENTE ?? 0;
+    document.getElementById('lblHoy').textContent = hoy;
+    document.getElementById('lblManana').textContent = manana;
+
+    const hoyItems = data.items.filter(x => x.fecha === hoy);
+    const manItems = data.items.filter(x => x.fecha === manana);
+    const proxItems = data.items.filter(x => x.fecha > manana).slice(0, 6);
+
+    document.getElementById('secHoy').innerHTML = hoyItems.length
+      ? renderItems(hoyItems)
+      : '<div class="empty">Hoy no hay envíos programados en la cola.</div>';
+
+    if (manItems.length) {
+      document.getElementById('secManana').innerHTML = renderItems(manItems);
+    } else {
+      const nextAfter = data.items.find(x => x.fecha > manana);
+      document.getElementById('secManana').innerHTML = '<div class="empty">Mañana no hay envíos (fin de semana).</div>' +
+        (nextAfter ? '<div style="margin-top:8px">' + renderItems([nextAfter]) + '</div>' : '');
+    }
+
+    document.getElementById('secProx').innerHTML = proxItems.length
+      ? renderItems(proxItems)
+      : '<div class="empty">No quedan más envíos próximos.</div>';
+  } catch (e) {
+    document.getElementById('syncInfo').textContent = 'Error cargando agenda.json';
+  }
+}
+loadAgenda();
+setInterval(loadAgenda, 60000);
+</script>
+</body>
+</html>
