@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-17T17:27:39-04:00",
+  "updated_at": "2026-12-17T18:04:01-04:00",
   "timezone_offset": "-04:00",
   "total_videos": 58,
   "summary": {
-    "PUBLICADO": 5,
+    "PUBLICADO": 6,
     "BORRADOR": 1,
-    "PENDIENTE": 226,
+    "PENDIENTE": 225,
     "ERROR": 0
   },
   "items": [
@@ -67,9 +67,9 @@
         },
         "youtube": {
           "hora": "18:00",
-          "status": "PENDIENTE",
-          "published_at": "",
-          "url": ""
+          "status": "PUBLICADO",
+          "published_at": "2026-12-17T18:03:58-04:00",
+          "url": "https://www.youtube.com/shorts/7cF2bp-Mamw"
         },
         "tiktok": {
           "hora": "20:00",
