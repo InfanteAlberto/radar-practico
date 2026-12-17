@@ -39,8 +39,21 @@
     .st-PUBLICADO { color:var(--ok); font-weight:700; }
     .st-BORRADOR { color:var(--draft); font-weight:700; }
     .st-PENDIENTE { color:var(--cyan); font-weight:700; }
+    .st-ATRASADO { color:var(--acc); font-weight:700; }
     .st-ERROR { color:var(--err); font-weight:700; }
     .empty { background:var(--card); border:1px dashed var(--bd); border-radius:12px; padding:14px; color:var(--muted); font-size:0.86rem; text-align:center; }
+    .act-bar { display:flex; gap:8px; margin-bottom:10px; flex-wrap:wrap; }
+    .act-pub { flex:1; background:var(--acc); color:#0f1115; border:none; border-radius:12px; padding:11px 14px; font-weight:800; font-size:0.88rem; cursor:pointer; min-width:170px; }
+    .act-sec { background:var(--card); color:var(--txt); border:1px solid var(--bd); border-radius:12px; padding:10px 12px; font-weight:600; font-size:0.82rem; cursor:pointer; text-decoration:none; display:inline-flex; align-items:center; justify-content:center; }
+    .act-pub:active, .act-sec:active { opacity:0.75; }
+    .pub-msg { font-size:0.82rem; padding:9px 12px; border-radius:10px; margin-bottom:12px; background:#11151d; border:1px solid var(--bd); display:none; line-height:1.4; }
+    .pub-panel { background:var(--card); border:1px solid #2b415e; border-radius:14px; padding:14px; margin-bottom:14px; display:none; }
+    .pub-panel h3 { margin:0 0 8px; font-size:0.95rem; color:var(--cyan); display:flex; justify-content:space-between; align-items:center; gap:8px; }
+    .pub-panel p { margin:0 0 10px; font-size:0.8rem; color:#cbd5e1; line-height:1.45; }
+    .pub-panel input { width:100%; background:#0f1115; color:var(--txt); border:1px solid var(--bd); border-radius:10px; padding:9px 10px; font-size:0.82rem; margin-bottom:8px; }
+    .pub-row { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:10px; }
+    .key-badge { font-size:0.72rem; padding:3px 8px; border-radius:999px; background:#11151d; border:1px solid var(--bd); color:var(--muted); }
+    .late-banner { background:#2a170a; border:1px solid #9a3412; color:#fed7aa; border-radius:12px; padding:10px 12px; font-size:0.82rem; margin-bottom:10px; display:none; line-height:1.4; }
   </style>
 </head>
 <body>
@@ -62,15 +75,41 @@
     <div class="stat"><strong id="cPen" style="color:var(--cyan)">-</strong><span>Pendientes</span></div>
   </div>
 
+  <div class="act-bar">
+    <button id="btnPubNow" class="act-pub" onclick="publishPending()">▶ Publicar pendientes</button>
+    <button id="btnKeyCfg" class="act-sec" onclick="togglePubPanel()">🔑 Llave</button>
+    <a class="act-sec" href="https://github.com/InfanteAlberto/radar-practico-autopublish/actions" target="_blank" rel="noopener">📋 Logs</a>
+  </div>
+  <div id="pubMsg" class="pub-msg"></div>
+
+  <div id="pubPanel" class="pub-panel">
+    <h3>
+      <span>Publicación manual en la nube</span>
+      <span id="keyStatusBadge" class="key-badge">Sin llave local</span>
+    </h3>
+    <p><strong>Opción 1 (sin configurar nada):</strong> abre GitHub Actions y toca <em>Run workflow</em>.</p>
+    <div class="pub-row">
+      <a class="act-sec" style="flex:1;border-color:var(--acc);color:var(--acc)" href="https://github.com/InfanteAlberto/radar-practico-autopublish/actions/workflows/autopublicar.yml" target="_blank" rel="noopener">Abrir GitHub Actions → Run workflow</a>
+    </div>
+    <p style="margin-top:6px"><strong>Opción 2 (1 toque desde el widget y aquí):</strong> guarda una llave local (Fine-Grained PAT) con permiso único <code>Actions: Read and write</code> sobre <code>radar-practico-autopublish</code>. Solo se guarda en tu teléfono.</p>
+    <input id="inpToken" type="password" placeholder="github_pat_..." autocomplete="off">
+    <div class="pub-row">
+      <button class="act-pub" style="min-width:140px;padding:9px 12px" onclick="saveLocalToken()">Guardar llave en este teléfono</button>
+      <button class="act-sec" onclick="clearLocalToken()">Borrar llave</button>
+      <a class="act-sec" href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Crear llave ↗</a>
+    </div>
+  </div>
+
   <div class="apk-box">
     <div>
-      <strong>Widget nativo para Android v1.1</strong>
-      Instala el APK v1.1 (IG + FB + YT + TT + caché sin red) y agrega el widget a tu inicio.
+      <strong>Widget nativo para Android v1.2</strong>
+      Botón ▶ Pub + IG/FB/YT/TT + caché sin red.
     </div>
-    <a class="apk-btn" href="RadarPractico-Widget.apk" download>Descargar v1.1</a>
+    <a class="apk-btn" href="RadarPractico-Widget.apk" download>Descargar v1.2</a>
   </div>
 
   <h2>Hoy <span id="lblHoy"></span></h2>
+  <div id="lateBanner" class="late-banner">⚠️ Hay envíos de hoy que ya pasaron su hora programada. Toca <strong>▶ Publicar pendientes</strong> para lanzarlos ahora.</div>
   <div id="secHoy"></div>
 
   <h2>Mañana <span id="lblManana"></span></h2>
@@ -85,35 +124,153 @@
 
 <script>
 const VET_OFFSET_MS = -4 * 3600 * 1000;
+const DISPATCH_API = 'https://api.github.com/repos/InfanteAlberto/radar-practico-autopublish/actions/workflows/autopublicar.yml/dispatches';
+const TOKEN_KEY = 'rp_gh_token';
+const LAST_PUB_KEY = 'rp_last_pub_ms';
+let fastPollTimer = null;
+
 function vetDateStr(deltaDays = 0) {
   const d = new Date(Date.now() + VET_OFFSET_MS + deltaDays * 86400 * 1000);
   return d.toISOString().slice(0, 10);
 }
-function badge(st) {
+function currentVetHHMM() {
+  const d = new Date(Date.now() + VET_OFFSET_MS);
+  return d.toISOString().slice(11, 16);
+}
+function getSavedToken() {
+  return (localStorage.getItem(TOKEN_KEY) || '').trim();
+}
+function updateKeyBadge() {
+  const hasWeb = !!getSavedToken();
+  const hasNative = !!(window.RadarAndroid && window.RadarAndroid.hasToken && window.RadarAndroid.hasToken());
+  const el = document.getElementById('keyStatusBadge');
+  if (hasWeb || hasNative) {
+    el.textContent = '🔑 Llave guardada en este teléfono';
+    el.style.color = 'var(--ok)';
+    el.style.borderColor = 'var(--ok)';
+  } else {
+    el.textContent = 'Sin llave local';
+    el.style.color = 'var(--muted)';
+    el.style.borderColor = 'var(--bd)';
+  }
+}
+function showPubMsg(txt, color) {
+  const box = document.getElementById('pubMsg');
+  box.textContent = txt;
+  box.style.display = 'block';
+  box.style.borderColor = color || 'var(--bd)';
+  box.style.color = color || 'var(--txt)';
+}
+function togglePubPanel(forceOpen) {
+  const p = document.getElementById('pubPanel');
+  const open = typeof forceOpen === 'boolean' ? forceOpen : (p.style.display === 'none' || !p.style.display);
+  p.style.display = open ? 'block' : 'none';
+  updateKeyBadge();
+}
+function saveLocalToken() {
+  const val = (document.getElementById('inpToken').value || '').trim();
+  if (!val) {
+    showPubMsg('Pega primero tu token de GitHub antes de guardar.', 'var(--err)');
+    return;
+  }
+  localStorage.setItem(TOKEN_KEY, val);
+  if (window.RadarAndroid && window.RadarAndroid.saveToken) {
+    window.RadarAndroid.saveToken(val);
+  }
+  document.getElementById('inpToken').value = '';
+  updateKeyBadge();
+  showPubMsg('🔑 Llave guardada solo en este teléfono (panel y widget sincronizados).', 'var(--ok)');
+}
+function clearLocalToken() {
+  localStorage.removeItem(TOKEN_KEY);
+  if (window.RadarAndroid && window.RadarAndroid.clearToken) {
+    window.RadarAndroid.clearToken();
+  }
+  document.getElementById('inpToken').value = '';
+  updateKeyBadge();
+  showPubMsg('Llave eliminada de este teléfono.', 'var(--muted)');
+}
+async function publishPending() {
+  const tok = getSavedToken();
+  if (!tok) {
+    togglePubPanel(true);
+    showPubMsg('Para publicar a 1 toque guarda tu llave abajo, o usa "Abrir GitHub Actions → Run workflow".', 'var(--cyan)');
+    return;
+  }
+  const last = Number(localStorage.getItem(LAST_PUB_KEY) || '0');
+  const waitSec = Math.ceil((60000 - (Date.now() - last)) / 1000);
+  if (waitSec > 0) {
+    showPubMsg(`Espera ${waitSec}s antes de lanzar otra publicación (protección anti-doble toque).`, 'var(--draft)');
+    return;
+  }
+  const btn = document.getElementById('btnPubNow');
+  btn.disabled = true;
+  btn.textContent = '🚀 Enviando…';
+  try {
+    const res = await fetch(DISPATCH_API, {
+      method: 'POST',
+      headers: {
+        'Authorization': 'Bearer ' + tok,
+        'Accept': 'application/vnd.github+json',
+        'X-GitHub-Api-Version': '2022-11-28',
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify({ ref: 'main', inputs: { dry_run: 'false' } })
+    });
+    if (res.ok) {
+      localStorage.setItem(LAST_PUB_KEY, String(Date.now()));
+      showPubMsg('🚀 Publicación iniciada en la nube. Actualizando estado automáticamente cada 15s durante 3 min…', 'var(--ok)');
+      if (fastPollTimer) clearInterval(fastPollTimer);
+      let ticks = 0;
+      fastPollTimer = setInterval(() => {
+        ticks++;
+        loadAgenda();
+        if (ticks >= 12) {
+          clearInterval(fastPollTimer);
+          fastPollTimer = null;
+        }
+      }, 15000);
+    } else if (res.status === 401 || res.status === 403) {
+      togglePubPanel(true);
+      showPubMsg('🔑 La llave fue rechazada o le falta el permiso "Actions: Read and write".', 'var(--err)');
+    } else {
+      showPubMsg(`❌ Error HTTP ${res.status} al disparar el flujo en GitHub.`, 'var(--err)');
+    }
+  } catch (err) {
+    showPubMsg('❌ Error de red al conectar con GitHub.', 'var(--err)');
+  } finally {
+    btn.disabled = false;
+    btn.textContent = '▶ Publicar pendientes';
+  }
+}
+function badge(st, overdue = false) {
   if (st === 'PUBLICADO') return '✅ PUBLICADO';
   if (st === 'BORRADOR') return '📥 BORRADOR';
   if (st === 'ERROR') return '❌ ERROR';
+  if (overdue) return '⚠️ ATRASADO';
   return '⏳ PENDIENTE';
 }
-function platBox(label, p) {
+function platBox(label, p, isToday, nowHHMM) {
   const st = p?.status || 'PENDIENTE';
-  const cls = 'st-' + st;
+  const overdue = !!(isToday && st === 'PENDIENTE' && p?.hora && nowHHMM > p.hora);
+  const cls = overdue ? 'st-ATRASADO' : ('st-' + st);
   const tag = p?.url ? 'a' : 'div';
   const href = p?.url ? `href="${p.url}" target="_blank" rel="noopener"` : '';
-  return `<${tag} class="plat" ${href}><div class="top"><span>${label}</span><span>${p?.hora || ''}</span></div><div class="${cls}">${badge(st)}</div></${tag}>`;
+  return `<${tag} class="plat" ${href}><div class="top"><span>${label}</span><span>${p?.hora || ''}</span></div><div class="${cls}">${badge(st, overdue)}</div></${tag}>`;
 }
-function renderItems(items) {
+function renderItems(items, hoyStr = '', nowHHMM = '') {
   return items.map(it => {
     const p = it.platforms || {};
+    const isToday = !!(hoyStr && it.fecha === hoyStr);
     return `
     <div class="card">
       <div class="v-title">#${it.orden} · ${it.titulo}</div>
       <div class="v-meta">${it.dia} ${it.fecha} · <code>${it.slug}</code> · ${it.pilar}</div>
       <div class="plats">
-        ${platBox('IG', p.instagram)}
-        ${p.facebook ? platBox('FB', p.facebook) : ''}
-        ${platBox('YT', p.youtube)}
-        ${platBox('TT', p.tiktok)}
+        ${platBox('IG', p.instagram, isToday, nowHHMM)}
+        ${p.facebook ? platBox('FB', p.facebook, isToday, nowHHMM) : ''}
+        ${platBox('YT', p.youtube, isToday, nowHHMM)}
+        ${platBox('TT', p.tiktok, isToday, nowHHMM)}
       </div>
     </div>
   `;
@@ -135,6 +292,12 @@ async function loadAgenda() {
 
     const hoyItems = data.items.filter(x => x.fecha === hoy);
     const manItems = data.items.filter(x => x.fecha === manana);
+    const nowHHMM = currentVetHHMM();
+    const hasOverdue = hoyItems.some(it =>
+      Object.values(it.platforms || {}).some(p => p.status === 'PENDIENTE' && p.hora && nowHHMM > p.hora)
+    );
+    document.getElementById('lateBanner').style.display = hasOverdue ? 'block' : 'none';
+
     const recItems = data.items
       .filter(x => x.fecha < hoy && Object.values(x.platforms || {}).some(p => p.status === 'PUBLICADO' || p.status === 'BORRADOR'))
       .reverse()
@@ -142,7 +305,7 @@ async function loadAgenda() {
     const proxItems = data.items.filter(x => x.fecha > manana).slice(0, 6);
 
     document.getElementById('secHoy').innerHTML = hoyItems.length
-      ? renderItems(hoyItems)
+      ? renderItems(hoyItems, hoy, nowHHMM)
       : '<div class="empty">Hoy no hay envíos programados en la cola.</div>';
 
     if (manItems.length) {
@@ -164,6 +327,10 @@ async function loadAgenda() {
     document.getElementById('syncInfo').textContent = 'Error cargando agenda.json';
   }
 }
+if (location.hash === '#publicar') {
+  togglePubPanel(true);
+}
+updateKeyBadge();
 loadAgenda();
 setInterval(loadAgenda, 60000);
 </script>
