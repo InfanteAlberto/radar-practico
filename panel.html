@@ -33,7 +33,7 @@
     .card { background:var(--card); border:1px solid var(--bd); border-radius:14px; padding:13px; margin-bottom:10px; }
     .v-title { font-weight:700; font-size:0.96rem; margin-bottom:4px; line-height:1.35; }
     .v-meta { font-size:0.75rem; color:var(--muted); margin-bottom:9px; }
-    .plats { display:grid; grid-template-columns:repeat(3,1fr); gap:6px; }
+    .plats { display:grid; grid-template-columns:repeat(2,1fr); gap:6px; }
     .plat { background:#11151d; border:1px solid var(--bd); border-radius:10px; padding:7px 8px; font-size:0.74rem; text-decoration:none; color:var(--txt); display:block; }
     .plat .top { display:flex; justify-content:space-between; color:var(--muted); font-weight:700; margin-bottom:3px; }
     .st-PUBLICADO { color:var(--ok); font-weight:700; }
@@ -64,10 +64,10 @@
 
   <div class="apk-box">
     <div>
-      <strong>Widget nativo para Android</strong>
-      Instala el APK y agrega el widget en tu pantalla de inicio.
+      <strong>Widget nativo para Android v1.1</strong>
+      Instala el APK v1.1 (IG + FB + YT + TT + caché sin red) y agrega el widget a tu inicio.
     </div>
-    <a class="apk-btn" href="RadarPractico-Widget.apk" download>Descargar Widget</a>
+    <a class="apk-btn" href="RadarPractico-Widget.apk" download>Descargar v1.1</a>
   </div>
 
   <h2>Hoy <span id="lblHoy"></span></h2>
@@ -75,6 +75,9 @@
 
   <h2>Mañana <span id="lblManana"></span></h2>
   <div id="secManana"></div>
+
+  <h2>Publicados recientes <span>(últimos envíos)</span></h2>
+  <div id="secRec"></div>
 
   <h2>Próximos envíos <span>(siguientes días)</span></h2>
   <div id="secProx"></div>
@@ -100,17 +103,21 @@ function platBox(label, p) {
   return `<${tag} class="plat" ${href}><div class="top"><span>${label}</span><span>${p?.hora || ''}</span></div><div class="${cls}">${badge(st)}</div></${tag}>`;
 }
 function renderItems(items) {
-  return items.map(it => `
+  return items.map(it => {
+    const p = it.platforms || {};
+    return `
     <div class="card">
       <div class="v-title">#${it.orden} · ${it.titulo}</div>
       <div class="v-meta">${it.dia} ${it.fecha} · <code>${it.slug}</code> · ${it.pilar}</div>
       <div class="plats">
-        ${platBox('IG', it.platforms.instagram)}
-        ${platBox('YT', it.platforms.youtube)}
-        ${platBox('TT', it.platforms.tiktok)}
+        ${platBox('IG', p.instagram)}
+        ${p.facebook ? platBox('FB', p.facebook) : ''}
+        ${platBox('YT', p.youtube)}
+        ${platBox('TT', p.tiktok)}
       </div>
     </div>
-  `).join('');
+  `;
+  }).join('');
 }
 async function loadAgenda() {
   try {
@@ -128,6 +135,10 @@ async function loadAgenda() {
 
     const hoyItems = data.items.filter(x => x.fecha === hoy);
     const manItems = data.items.filter(x => x.fecha === manana);
+    const recItems = data.items
+      .filter(x => x.fecha < hoy && Object.values(x.platforms || {}).some(p => p.status === 'PUBLICADO' || p.status === 'BORRADOR'))
+      .reverse()
+      .slice(0, 5);
     const proxItems = data.items.filter(x => x.fecha > manana).slice(0, 6);
 
     document.getElementById('secHoy').innerHTML = hoyItems.length
@@ -141,6 +152,10 @@ async function loadAgenda() {
       document.getElementById('secManana').innerHTML = '<div class="empty">Mañana no hay envíos (fin de semana).</div>' +
         (nextAfter ? '<div style="margin-top:8px">' + renderItems([nextAfter]) + '</div>' : '');
     }
+
+    document.getElementById('secRec').innerHTML = recItems.length
+      ? renderItems(recItems)
+      : '<div class="empty">Aún no hay envíos anteriores publicados.</div>';
 
     document.getElementById('secProx').innerHTML = proxItems.length
       ? renderItems(proxItems)
