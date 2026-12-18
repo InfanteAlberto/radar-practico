@@ -2,12 +2,12 @@ name: Disparar Autopublicador Radar Practico
 
 on:
   schedule:
-    # Hora local Venezuela (UTC-04:00) Lun-Vie — minutos fuera de pico con reintentos:
-    - cron: '32,47 17 * * 1-5'   # 13:32 y 13:47 (-04:00) Instagram + Facebook (13:30)
-    - cron: '12 18 * * 1-5'      # 14:12 (-04:00) Respaldo IG + FB
-    - cron: '7,27 22 * * 1-5'    # 18:07 y 18:27 (-04:00) YouTube Shorts (18:00)
-    - cron: '7,27 0 * * 2-6'     # 20:07 y 20:27 (-04:00) TikTok (20:00)
-    - cron: '37 1 * * 2-6'       # 21:37 (-04:00) Reintento final de seguridad
+    # Hora local Venezuela (UTC-04:00) Lun-Dom (todos los días) — minutos fuera de pico con reintentos:
+    - cron: '32,47 17 * * *'   # 13:32 y 13:47 (-04:00) Instagram + Facebook (13:30)
+    - cron: '12 18 * * *'      # 14:12 (-04:00) Respaldo IG + FB
+    - cron: '7,27 22 * * *'    # 18:07 y 18:27 (-04:00) YouTube Shorts (18:00)
+    - cron: '7,27 0 * * *'     # 20:07 y 20:27 (-04:00) TikTok (20:00)
+    - cron: '37 1 * * *'       # 21:37 (-04:00) Reintento final de seguridad
   workflow_dispatch:
     inputs:
       dry_run:
