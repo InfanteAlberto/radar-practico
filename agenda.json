@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-17T20:38:44-04:00",
+  "updated_at": "2026-12-17T21:00:39-04:00",
   "timezone_offset": "-04:00",
-  "total_videos": 58,
+  "total_videos": 59,
   "summary": {
     "PUBLICADO": 6,
     "BORRADOR": 2,
-    "PENDIENTE": 224,
+    "PENDIENTE": 228,
     "ERROR": 0
   },
   "items": [
@@ -86,6 +86,42 @@
       "fecha": "2026-12-18",
       "dia": "Vie",
       "semana": 1,
+      "slug": "59-llivia-1659",
+      "titulo": "El trozo de España atrapado dentro de Francia por una sola palabra (Llívia, 1659)",
+      "pilar": "Pilar 6",
+      "tiktok_copy": "Hay un lugar en España donde, para conducir al resto de España, primero tienes que cruzar por Francia. Por una sola palabra en 1659, Llívia sigue siendo España dentro de Francia. #Geografia #HistoriaReal #Llivia #Fronteras #DatosCuriosos",
+      "platforms": {
+        "instagram": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "facebook": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "youtube": {
+          "hora": "18:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "tiktok": {
+          "hora": "20:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "orden": 4,
+      "fecha": "2026-12-19",
+      "dia": "Sáb",
+      "semana": 1,
       "slug": "43-navidad-kfc-japon",
       "titulo": "Cómo una campaña de marketing de 1974 hizo que millones coman pollo frito en Navidad en Japón",
       "pilar": "Pilar 7",
@@ -118,9 +154,9 @@
       }
     },
     {
-      "orden": 4,
-      "fecha": "2026-12-19",
-      "dia": "Sáb",
+      "orden": 5,
+      "fecha": "2026-12-20",
+      "dia": "Dom",
       "semana": 1,
       "slug": "40-tregua-navidad-1914",
       "titulo": "La noche de Navidad en que dos ejércitos enemigos dejaron las armas y jugaron fútbol (Tregua de Navidad, 1914)",
@@ -154,9 +190,9 @@
       }
     },
     {
-      "orden": 5,
-      "fecha": "2026-12-20",
-      "dia": "Dom",
+      "orden": 6,
+      "fecha": "2026-12-21",
+      "dia": "Lun",
       "semana": 1,
       "slug": "01-microondas-agua",
       "titulo": "Por qué el microondas calienta la comida pero no el plato",
@@ -190,9 +226,9 @@
       }
     },
     {
-      "orden": 6,
-      "fecha": "2026-12-21",
-      "dia": "Lun",
+      "orden": 7,
+      "fecha": "2026-12-22",
+      "dia": "Mar",
       "semana": 1,
       "slug": "08-pago-minimo-tarjeta",
       "titulo": "La trampa matemática del pago mínimo de la tarjeta",
@@ -226,10 +262,10 @@
       }
     },
     {
-      "orden": 7,
-      "fecha": "2026-12-22",
-      "dia": "Mar",
-      "semana": 1,
+      "orden": 8,
+      "fecha": "2026-12-23",
+      "dia": "Mié",
+      "semana": 2,
       "slug": "15-stanislav-petrov",
       "titulo": "El hombre que detuvo la Tercera Guerra Mundial sin apretar un botón (1983)",
       "pilar": "Pilar 3",
@@ -262,9 +298,9 @@
       }
     },
     {
-      "orden": 8,
-      "fecha": "2026-12-23",
-      "dia": "Mié",
+      "orden": 9,
+      "fecha": "2026-12-24",
+      "dia": "Jue",
       "semana": 2,
       "slug": "22-mito-10-cerebro",
       "titulo": "El mito del 10% del cerebro (y qué hace de verdad mientras duermes)",
@@ -298,9 +334,9 @@
       }
     },
     {
-      "orden": 9,
-      "fecha": "2026-12-24",
-      "dia": "Jue",
+      "orden": 10,
+      "fecha": "2026-12-25",
+      "dia": "Vie",
       "semana": 2,
       "slug": "49-contramanillar-moto",
       "titulo": "El secreto físico de las motos: a alta velocidad, para doblar a la derecha giras el manillar a la izquierda",
@@ -334,9 +370,9 @@
       }
     },
     {
-      "orden": 10,
-      "fecha": "2026-12-25",
-      "dia": "Vie",
+      "orden": 11,
+      "fecha": "2026-12-26",
+      "dia": "Sáb",
       "semana": 2,
       "slug": "02-gps-relatividad",
       "titulo": "Cómo sabe tu GPS dónde estás (y por qué necesita a Einstein)",
@@ -370,9 +406,9 @@
       }
     },
     {
-      "orden": 11,
-      "fecha": "2026-12-26",
-      "dia": "Sáb",
+      "orden": 12,
+      "fecha": "2026-12-27",
+      "dia": "Dom",
       "semana": 2,
       "slug": "09-distancia-frenado",
       "titulo": "Por qué ir al doble de velocidad no duplica tu frenada: la cuadruplica",
@@ -406,9 +442,9 @@
       }
     },
     {
-      "orden": 12,
-      "fecha": "2026-12-27",
-      "dia": "Dom",
+      "orden": 13,
+      "fecha": "2026-12-28",
+      "dia": "Lun",
       "semana": 2,
       "slug": "16-patente-cinturon",
       "titulo": "La empresa que regaló un invento multimillonario para salvar un millón de vidas (1959)",
@@ -442,9 +478,9 @@
       }
     },
     {
-      "orden": 13,
-      "fecha": "2026-12-28",
-      "dia": "Lun",
+      "orden": 14,
+      "fecha": "2026-12-29",
+      "dia": "Mar",
       "semana": 2,
       "slug": "23-tu-voz-grabada",
       "titulo": "Por qué odias cómo suena tu propia voz en una nota de voz",
@@ -478,10 +514,10 @@
       }
     },
     {
-      "orden": 14,
-      "fecha": "2026-12-29",
-      "dia": "Mar",
-      "semana": 2,
+      "orden": 15,
+      "fecha": "2026-12-30",
+      "dia": "Mié",
+      "semana": 3,
       "slug": "29-relampago-catatumbo",
       "titulo": "El lugar de Venezuela donde caen relámpagos casi todas las noches del año (Relámpago del Catatumbo)",
       "pilar": "Pilar 5",
@@ -514,9 +550,9 @@
       }
     },
     {
-      "orden": 15,
-      "fecha": "2026-12-30",
-      "dia": "Mié",
+      "orden": 16,
+      "fecha": "2026-12-31",
+      "dia": "Jue",
       "semana": 3,
       "slug": "50-casco-moto-eps",
       "titulo": "Por qué un casco de moto sirve para un solo golpe fuerte aunque por fuera parezca intacto",
@@ -550,9 +586,9 @@
       }
     },
     {
-      "orden": 16,
-      "fecha": "2026-12-31",
-      "dia": "Jue",
+      "orden": 17,
+      "fecha": "2027-01-01",
+      "dia": "Vie",
       "semana": 3,
       "slug": "03-codigo-barras",
       "titulo": "El código de barras no lee las rayas negras, lee lo blanco",
@@ -586,9 +622,9 @@
       }
     },
     {
-      "orden": 17,
-      "fecha": "2027-01-01",
-      "dia": "Vie",
+      "orden": 18,
+      "fecha": "2027-01-02",
+      "dia": "Sáb",
       "semana": 3,
       "slug": "10-cloro-mezclas",
       "titulo": "Por qué jamás debes mezclar cloro con vinagre o amoníaco",
@@ -622,9 +658,9 @@
       }
     },
     {
-      "orden": 18,
-      "fecha": "2027-01-02",
-      "dia": "Sáb",
+      "orden": 19,
+      "fecha": "2027-01-03",
+      "dia": "Dom",
       "semana": 3,
       "slug": "17-palacio-cartero",
       "titulo": "El cartero que construyó un palacio durante 33 años con piedras de su ruta (1879)",
@@ -658,9 +694,9 @@
       }
     },
     {
-      "orden": 19,
-      "fecha": "2027-01-03",
-      "dia": "Dom",
+      "orden": 20,
+      "fecha": "2027-01-04",
+      "dia": "Lun",
       "semana": 3,
       "slug": "24-tiempo-mas-rapido",
       "titulo": "Por qué los años parecen pasar más rápido cuando creces",
@@ -694,9 +730,9 @@
       }
     },
     {
-      "orden": 20,
-      "fecha": "2027-01-04",
-      "dia": "Lun",
+      "orden": 21,
+      "fecha": "2027-01-05",
+      "dia": "Mar",
       "semana": 3,
       "slug": "30-salto-angel-niebla",
       "titulo": "Por qué el agua del Salto Ángel se convierte en niebla antes de tocar el suelo",
@@ -730,10 +766,10 @@
       }
     },
     {
-      "orden": 21,
-      "fecha": "2027-01-05",
-      "dia": "Mar",
-      "semana": 3,
+      "orden": 22,
+      "fecha": "2027-01-06",
+      "dia": "Mié",
+      "semana": 4,
       "slug": "35-autopista-edificio-japon",
       "titulo": "El edificio de Japón que tiene una autopista atravesando sus pisos 5, 6 y 7 (Gate Tower Building, Osaka)",
       "pilar": "Pilar 6",
@@ -766,9 +802,9 @@
       }
     },
     {
-      "orden": 22,
-      "fecha": "2027-01-06",
-      "dia": "Mié",
+      "orden": 23,
+      "fecha": "2027-01-07",
+      "dia": "Jue",
       "semana": 4,
       "slug": "44-mario-nubes-arbustos",
       "titulo": "El truco genial de Nintendo para meter Super Mario Bros. en menos memoria que una foto de hoy (1985)",
@@ -802,9 +838,9 @@
       }
     },
     {
-      "orden": 23,
-      "fecha": "2027-01-07",
-      "dia": "Jue",
+      "orden": 24,
+      "fecha": "2027-01-08",
+      "dia": "Vie",
       "semana": 4,
       "slug": "51-diferencial-carro",
       "titulo": "El engranaje genial que permite que tu carro doble sin patinar (el diferencial)",
@@ -838,9 +874,9 @@
       }
     },
     {
-      "orden": 24,
-      "fecha": "2027-01-08",
-      "dia": "Vie",
+      "orden": 25,
+      "fecha": "2027-01-09",
+      "dia": "Sáb",
       "semana": 4,
       "slug": "04-airbag-30ms",
       "titulo": "Cómo se infla un airbag más rápido que un parpadeo",
@@ -874,9 +910,9 @@
       }
     },
     {
-      "orden": 25,
-      "fecha": "2027-01-09",
-      "dia": "Sáb",
+      "orden": 26,
+      "fecha": "2027-01-10",
+      "dia": "Dom",
       "semana": 4,
       "slug": "11-detectar-acv",
       "titulo": "La prueba de 10 segundos que puede salvar a alguien de un derrame",
@@ -910,9 +946,9 @@
       }
     },
     {
-      "orden": 26,
-      "fecha": "2027-01-10",
-      "dia": "Dom",
+      "orden": 27,
+      "fecha": "2027-01-11",
+      "dia": "Lun",
       "semana": 4,
       "slug": "18-agloe-pueblo-falso",
       "titulo": "La ciudad falsa que inventaron para atrapar copiones… y se volvió real (1930s)",
@@ -946,9 +982,9 @@
       }
     },
     {
-      "orden": 27,
-      "fecha": "2027-01-11",
-      "dia": "Lun",
+      "orden": 28,
+      "fecha": "2027-01-12",
+      "dia": "Mar",
       "semana": 4,
       "slug": "25-sesgo-superviviente",
       "titulo": "Por qué reforzaron las partes SIN balas de los aviones (sesgo del superviviente)",
@@ -982,10 +1018,10 @@
       }
     },
     {
-      "orden": 28,
-      "fecha": "2027-01-12",
-      "dia": "Mar",
-      "semana": 4,
+      "orden": 29,
+      "fecha": "2027-01-13",
+      "dia": "Mié",
+      "semana": 5,
       "slug": "31-bisturi-diamante-venezuela",
       "titulo": "El venezolano que inventó el bisturí de diamante que hoy usan cirujanos y científicos del mundo (Humberto Fernández-Morán)",
       "pilar": "Pilar 5",
@@ -1018,9 +1054,9 @@
       }
     },
     {
-      "orden": 29,
-      "fecha": "2027-01-13",
-      "dia": "Mié",
+      "orden": 30,
+      "fecha": "2027-01-14",
+      "dia": "Jue",
       "semana": 5,
       "slug": "36-boveda-semillas-svalbard",
       "titulo": "La bóveda subterránea en el Ártico que guarda las semillas de toda la humanidad (Svalbard, Noruega)",
@@ -1054,9 +1090,9 @@
       }
     },
     {
-      "orden": 30,
-      "fecha": "2027-01-14",
-      "dia": "Jue",
+      "orden": 31,
+      "fecha": "2027-01-15",
+      "dia": "Vie",
       "semana": 5,
       "slug": "45-niebla-silent-hill",
       "titulo": "La famosa niebla de Silent Hill no era para dar miedo… era para ocultar una limitación técnica (1999)",
@@ -1090,9 +1126,9 @@
       }
     },
     {
-      "orden": 31,
-      "fecha": "2027-01-15",
-      "dia": "Vie",
+      "orden": 32,
+      "fecha": "2027-01-16",
+      "dia": "Sáb",
       "semana": 5,
       "slug": "52-frenos-abs-carro",
       "titulo": "Por qué los frenos ABS hacen vibrar el pedal (y por qué nunca debes soltarlo)",
@@ -1126,9 +1162,9 @@
       }
     },
     {
-      "orden": 32,
-      "fecha": "2027-01-16",
-      "dia": "Sáb",
+      "orden": 33,
+      "fecha": "2027-01-17",
+      "dia": "Dom",
       "semana": 5,
       "slug": "05-barcos-acero",
       "titulo": "Por qué un barco de 200.000 toneladas de acero no se hunde",
@@ -1162,9 +1198,9 @@
       }
     },
     {
-      "orden": 33,
-      "fecha": "2027-01-17",
-      "dia": "Dom",
+      "orden": 34,
+      "fecha": "2027-01-18",
+      "dia": "Lun",
       "semana": 5,
       "slug": "12-efecto-senuelo",
       "titulo": "Por qué existe el vaso mediano en el cine (efecto señuelo)",
@@ -1198,9 +1234,9 @@
       }
     },
     {
-      "orden": 34,
-      "fecha": "2027-01-18",
-      "dia": "Lun",
+      "orden": 35,
+      "fecha": "2027-01-19",
+      "dia": "Mar",
       "semana": 5,
       "slug": "19-error-nasa-marte",
       "titulo": "La sonda de 125 millones que la NASA perdió por confundir libras y newtons (1999)",
@@ -1234,10 +1270,10 @@
       }
     },
     {
-      "orden": 35,
-      "fecha": "2027-01-19",
-      "dia": "Mar",
-      "semana": 5,
+      "orden": 36,
+      "fecha": "2027-01-20",
+      "dia": "Mié",
+      "semana": 6,
       "slug": "26-antibioticos-virus",
       "titulo": "Por qué tomar antibióticos para un resfriado crea superbacterias",
       "pilar": "Pilar 4",
@@ -1270,9 +1306,9 @@
       }
     },
     {
-      "orden": 36,
-      "fecha": "2027-01-20",
-      "dia": "Mié",
+      "orden": 37,
+      "fecha": "2027-01-21",
+      "dia": "Jue",
       "semana": 6,
       "slug": "32-cueva-guacharo-ecolocalizacion",
       "titulo": "El pájaro venezolano que navega en oscuridad total usando sonar como un murciélago (El Guácharo)",
@@ -1306,9 +1342,9 @@
       }
     },
     {
-      "orden": 37,
-      "fecha": "2027-01-21",
-      "dia": "Jue",
+      "orden": 38,
+      "fecha": "2027-01-22",
+      "dia": "Vie",
       "semana": 6,
       "slug": "37-isla-faisanes-frontera",
       "titulo": "La isla entre España y Francia que cambia de país cada 6 meses (Isla de los Faisanes)",
@@ -1342,9 +1378,9 @@
       }
     },
     {
-      "orden": 38,
-      "fecha": "2027-01-22",
-      "dia": "Vie",
+      "orden": 39,
+      "fecha": "2027-01-23",
+      "dia": "Sáb",
       "semana": 6,
       "slug": "46-space-invaders-velocidad",
       "titulo": "Por qué Space Invaders se aceleraba mientras matabas enemigos (fue un accidente de hardware, 1978)",
@@ -1378,9 +1414,9 @@
       }
     },
     {
-      "orden": 39,
-      "fecha": "2027-01-23",
-      "dia": "Sáb",
+      "orden": 40,
+      "fecha": "2027-01-24",
+      "dia": "Dom",
       "semana": 6,
       "slug": "53-turbo-motor-carro",
       "titulo": "Cómo un turbo saca más potencia usando el humo que tu motor iba a botar",
@@ -1414,9 +1450,9 @@
       }
     },
     {
-      "orden": 40,
-      "fecha": "2027-01-24",
-      "dia": "Dom",
+      "orden": 41,
+      "fecha": "2027-01-25",
+      "dia": "Lun",
       "semana": 6,
       "slug": "56-ventanas-avion-redondas",
       "titulo": "Por qué las ventanas de los aviones son redondas y no cuadradas (la lección fatal de 1954)",
@@ -1450,9 +1486,9 @@
       }
     },
     {
-      "orden": 41,
-      "fecha": "2027-01-25",
-      "dia": "Lun",
+      "orden": 42,
+      "fecha": "2027-01-26",
+      "dia": "Mar",
       "semana": 6,
       "slug": "06-cables-submarinos",
       "titulo": "Tu WhatsApp no viaja por satélite, cruza el fondo del océano",
@@ -1486,10 +1522,10 @@
       }
     },
     {
-      "orden": 42,
-      "fecha": "2027-01-26",
-      "dia": "Mar",
-      "semana": 6,
+      "orden": 43,
+      "fecha": "2027-01-27",
+      "dia": "Mié",
+      "semana": 7,
       "slug": "13-consumo-preferente",
       "titulo": "La diferencia entre «caducidad» y «consumo preferente»",
       "pilar": "Pilar 2",
@@ -1522,9 +1558,9 @@
       }
     },
     {
-      "orden": 43,
-      "fecha": "2027-01-27",
-      "dia": "Mié",
+      "orden": 44,
+      "fecha": "2027-01-28",
+      "dia": "Jue",
       "semana": 7,
       "slug": "20-guerra-emues",
       "titulo": "La vez que el ejército australiano le declaró la guerra a unas aves… y perdió (1932)",
@@ -1558,9 +1594,9 @@
       }
     },
     {
-      "orden": 44,
-      "fecha": "2027-01-28",
-      "dia": "Jue",
+      "orden": 45,
+      "fecha": "2027-01-29",
+      "dia": "Vie",
       "semana": 7,
       "slug": "27-cafe-adenosina",
       "titulo": "El café no te da energía: solo tapa el botón de cansancio",
@@ -1594,9 +1630,9 @@
       }
     },
     {
-      "orden": 45,
-      "fecha": "2027-01-29",
-      "dia": "Vie",
+      "orden": 46,
+      "fecha": "2027-01-30",
+      "dia": "Sáb",
       "semana": 7,
       "slug": "33-teleferico-merida-ingenieria",
       "titulo": "Cómo suben cables de acero a más de 4.700 metros en el teleférico más alto del mundo (Mukumbarí, Mérida)",
@@ -1630,9 +1666,9 @@
       }
     },
     {
-      "orden": 46,
-      "fecha": "2027-01-30",
-      "dia": "Sáb",
+      "orden": 47,
+      "fecha": "2027-01-31",
+      "dia": "Dom",
       "semana": 7,
       "slug": "38-ciudad-subterranea-australia",
       "titulo": "La ciudad en Australia donde casi todos viven bajo tierra para escapar del calor (Coober Pedy)",
@@ -1666,9 +1702,9 @@
       }
     },
     {
-      "orden": 47,
-      "fecha": "2027-01-31",
-      "dia": "Dom",
+      "orden": 48,
+      "fecha": "2027-02-01",
+      "dia": "Lun",
       "semana": 7,
       "slug": "47-truco-culling-juegos",
       "titulo": "El truco invisible de los videojuegos modernos: el mundo detrás de ti deja de existir",
@@ -1702,9 +1738,9 @@
       }
     },
     {
-      "orden": 48,
-      "fecha": "2027-02-01",
-      "dia": "Lun",
+      "orden": 49,
+      "fecha": "2027-02-02",
+      "dia": "Mar",
       "semana": 7,
       "slug": "54-frenos-aire-gandola",
       "titulo": "Por qué las gandolas (camiones pesados) frenan con aire… y qué pasa si pierden presión",
@@ -1738,10 +1774,10 @@
       }
     },
     {
-      "orden": 49,
-      "fecha": "2027-02-02",
-      "dia": "Mar",
-      "semana": 7,
+      "orden": 50,
+      "fecha": "2027-02-03",
+      "dia": "Mié",
+      "semana": 8,
       "slug": "57-amortiguador-rascacielos",
       "titulo": "La bola de acero de 660 toneladas colgada dentro de un rascacielos para que no se caiga (Taipei 101)",
       "pilar": "Pilar 10",
@@ -1774,9 +1810,9 @@
       }
     },
     {
-      "orden": 50,
-      "fecha": "2027-02-03",
-      "dia": "Mié",
+      "orden": 51,
+      "fecha": "2027-02-04",
+      "dia": "Jue",
       "semana": 8,
       "slug": "07-pantallas-rgb",
       "titulo": "Tu pantalla no tiene color amarillo (te está engañando el ojo)",
@@ -1810,9 +1846,9 @@
       }
     },
     {
-      "orden": 51,
-      "fecha": "2027-02-04",
-      "dia": "Jue",
+      "orden": 52,
+      "fecha": "2027-02-05",
+      "dia": "Vie",
       "semana": 8,
       "slug": "14-quemaduras-hielo",
       "titulo": "Por qué nunca debes poner hielo ni pasta dental en una quemadura",
@@ -1846,9 +1882,9 @@
       }
     },
     {
-      "orden": 52,
-      "fecha": "2027-02-05",
-      "dia": "Vie",
+      "orden": 53,
+      "fecha": "2027-02-06",
+      "dia": "Sáb",
       "semana": 8,
       "slug": "21-semmelweis-manos",
       "titulo": "El médico al que llamaron loco por pedir que se lavaran las manos (1847)",
@@ -1882,9 +1918,9 @@
       }
     },
     {
-      "orden": 53,
-      "fecha": "2027-02-06",
-      "dia": "Sáb",
+      "orden": 54,
+      "fecha": "2027-02-07",
+      "dia": "Dom",
       "semana": 8,
       "slug": "28-precios-vuelos",
       "titulo": "Por qué el mismo boleto de avión cambia de precio 4 veces al día",
@@ -1918,9 +1954,9 @@
       }
     },
     {
-      "orden": 54,
-      "fecha": "2027-02-07",
-      "dia": "Dom",
+      "orden": 55,
+      "fecha": "2027-02-08",
+      "dia": "Lun",
       "semana": 8,
       "slug": "34-puente-maracaibo-ingenieria",
       "titulo": "Cómo construyeron un puente de casi 9 kilómetros sobre el Lago de Maracaibo (1962)",
@@ -1954,9 +1990,9 @@
       }
     },
     {
-      "orden": 55,
-      "fecha": "2027-02-08",
-      "dia": "Lun",
+      "orden": 56,
+      "fecha": "2027-02-09",
+      "dia": "Mar",
       "semana": 8,
       "slug": "39-aeropuerto-playa-escocia",
       "titulo": "El único aeropuerto comercial del mundo donde la pista desaparece bajo el mar dos veces al día (Barra, Escocia)",
@@ -1990,10 +2026,10 @@
       }
     },
     {
-      "orden": 56,
-      "fecha": "2027-02-09",
-      "dia": "Mar",
-      "semana": 8,
+      "orden": 57,
+      "fecha": "2027-02-10",
+      "dia": "Mié",
+      "semana": 9,
       "slug": "48-tetris-historia-real",
       "titulo": "El ingeniero soviético que creó Tetris en su tiempo libre… y casi nadie cobró por él al inicio (1984)",
       "pilar": "Pilar 8",
@@ -2026,9 +2062,9 @@
       }
     },
     {
-      "orden": 57,
-      "fecha": "2027-02-10",
-      "dia": "Mié",
+      "orden": 58,
+      "fecha": "2027-02-11",
+      "dia": "Jue",
       "semana": 9,
       "slug": "55-puntos-ciegos-gandola",
       "titulo": "Los 4 puntos ciegos mortales de una gandola (y la regla de los espejos para sobrevivir)",
@@ -2062,9 +2098,9 @@
       }
     },
     {
-      "orden": 58,
-      "fecha": "2027-02-11",
-      "dia": "Jue",
+      "orden": 59,
+      "fecha": "2027-02-12",
+      "dia": "Vie",
       "semana": 9,
       "slug": "58-hormigon-romano",
       "titulo": "Por qué los muelles romanos de hace 2.000 años son más fuertes hoy que el concreto moderno",
