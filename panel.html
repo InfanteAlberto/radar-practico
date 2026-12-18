@@ -54,6 +54,10 @@
     .pub-row { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:10px; }
     .key-badge { font-size:0.72rem; padding:3px 8px; border-radius:999px; background:#11151d; border:1px solid var(--bd); color:var(--muted); }
     .late-banner { background:#2a170a; border:1px solid #9a3412; color:#fed7aa; border-radius:12px; padding:10px 12px; font-size:0.82rem; margin-bottom:10px; display:none; line-height:1.4; }
+    .copy-row { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-top:8px; padding:7px 9px; background:#11151d; border:1px solid var(--bd); border-radius:10px; }
+    .copy-preview { font-size:0.73rem; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; flex:1; }
+    .copy-btn { background:var(--card); color:var(--cyan); border:1px solid var(--bd); border-radius:8px; padding:5px 9px; font-size:0.73rem; font-weight:700; cursor:pointer; white-space:nowrap; }
+    .copy-btn:active { opacity:0.75; }
   </style>
 </head>
 <body>
@@ -243,6 +247,39 @@ async function publishPending() {
     btn.textContent = '▶ Publicar pendientes';
   }
 }
+const COPY_MAP = {};
+function escHtml(s) {
+  return String(s || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+async function copyTikTok(slug, btn) {
+  const text = COPY_MAP[slug] || '';
+  if (!text) return;
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      await navigator.clipboard.writeText(text);
+    } else {
+      throw new Error('fallback');
+    }
+  } catch (e) {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand('copy');
+    document.body.removeChild(ta);
+  }
+  const prev = btn.textContent;
+  btn.textContent = '✅ Copiado';
+  btn.style.color = 'var(--ok)';
+  btn.style.borderColor = 'var(--ok)';
+  setTimeout(() => {
+    btn.textContent = prev;
+    btn.style.color = 'var(--cyan)';
+    btn.style.borderColor = 'var(--bd)';
+  }, 2000);
+}
 function badge(st, overdue = false) {
   if (st === 'PUBLICADO') return '✅ PUBLICADO';
   if (st === 'BORRADOR') return '📥 BORRADOR';
@@ -262,16 +299,23 @@ function renderItems(items, hoyStr = '', nowHHMM = '') {
   return items.map(it => {
     const p = it.platforms || {};
     const isToday = !!(hoyStr && it.fecha === hoyStr);
+    const ttCopy = it.tiktok_copy || '';
+    const copyBar = ttCopy ? `
+      <div class="copy-row">
+        <div class="copy-preview">${escHtml(ttCopy)}</div>
+        <button class="copy-btn" onclick="copyTikTok('${escHtml(it.slug)}', this)">📋 Copiar copy</button>
+      </div>` : '';
     return `
     <div class="card">
-      <div class="v-title">#${it.orden} · ${it.titulo}</div>
-      <div class="v-meta">${it.dia} ${it.fecha} · <code>${it.slug}</code> · ${it.pilar}</div>
+      <div class="v-title">#${it.orden} · ${escHtml(it.titulo)}</div>
+      <div class="v-meta">${escHtml(it.dia)} ${escHtml(it.fecha)} · <code>${escHtml(it.slug)}</code> · ${escHtml(it.pilar)}</div>
       <div class="plats">
         ${platBox('IG', p.instagram, isToday, nowHHMM)}
         ${p.facebook ? platBox('FB', p.facebook, isToday, nowHHMM) : ''}
         ${platBox('YT', p.youtube, isToday, nowHHMM)}
         ${platBox('TT', p.tiktok, isToday, nowHHMM)}
       </div>
+      ${copyBar}
     </div>
   `;
   }).join('');
@@ -280,6 +324,7 @@ async function loadAgenda() {
   try {
     const res = await fetch('./agenda.json?t=' + Date.now(), { cache: 'no-store' });
     const data = await res.json();
+    (data.items || []).forEach(it => { COPY_MAP[it.slug] = it.tiktok_copy || ''; });
     const hoy = vetDateStr(0);
     const manana = vetDateStr(1);
 
