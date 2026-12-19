@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-18T18:13:17-04:00",
+  "updated_at": "2026-12-18T20:25:33-04:00",
   "timezone_offset": "-04:00",
   "total_videos": 59,
   "summary": {
     "PUBLICADO": 9,
     "BORRADOR": 2,
-    "PENDIENTE": 225,
-    "ERROR": 0
+    "PENDIENTE": 224,
+    "ERROR": 1
   },
   "items": [
     {
@@ -111,7 +111,7 @@
         },
         "tiktok": {
           "hora": "20:00",
-          "status": "PENDIENTE",
+          "status": "ERROR",
           "published_at": "",
           "url": ""
         }
