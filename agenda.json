@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-21T18:05:39-04:00",
+  "updated_at": "2026-12-21T19:20:48-04:00",
   "timezone_offset": "-04:00",
-  "total_videos": 69,
+  "total_videos": 95,
   "summary": {
     "PUBLICADO": 18,
     "BORRADOR": 5,
-    "PENDIENTE": 253,
+    "PENDIENTE": 357,
     "ERROR": 0
   },
   "items": [
@@ -230,6 +230,42 @@
       "fecha": "2026-12-22",
       "dia": "Mar",
       "semana": 1,
+      "slug": "71-doomsday-rdj-audicion-2005",
+      "titulo": "Antes de ser Iron Man, Marvel rechazó a Robert Downey Jr. para hacer de Doctor Doom",
+      "pilar": "Pilar 11",
+      "tiktok_copy": "Mucho antes de ser Iron Man, Robert Downey Junior entró a una oficina de Marvel para intentar ser Doctor Doom… y lo rechazaron. Ocurrió para Los Cuatro Fantásticos de 2005, pero gracias a aquella prueba Kevin Feige ya recordaba su talento cuando Jon Favreau lo pidió para Iron Man en 2008. Dos décadas después, Marvel le dio por fin el papel del villano. #AvengersDoomsday #Marvel #DoctorDoom #RobertDowneyJr #Cine #DatosCuriosos",
+      "platforms": {
+        "instagram": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "facebook": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "youtube": {
+          "hora": "18:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "tiktok": {
+          "hora": "20:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "orden": 8,
+      "fecha": "2026-12-23",
+      "dia": "Mié",
+      "semana": 2,
       "slug": "01-microondas-agua",
       "titulo": "Por qué el microondas calienta la comida pero no el plato",
       "pilar": "Pilar 1",
@@ -262,9 +298,45 @@
       }
     },
     {
-      "orden": 8,
-      "fecha": "2026-12-23",
-      "dia": "Mié",
+      "orden": 9,
+      "fecha": "2026-12-24",
+      "dia": "Jue",
+      "semana": 2,
+      "slug": "70-chatgpt-detecto-derrame",
+      "titulo": "Entró a ChatGPT para arreglar su computadora… y la IA le ordenó llamar a una ambulancia",
+      "pilar": "Pilar 4",
+      "tiktok_copy": "Un hombre de sesenta años solo le pidió ayuda a ChatGPT para arreglar un fallo en su computadora. Minutos después, la IA le ordenó llamar a una ambulancia de inmediato. Al detectar que sus mensajes se volvieron incoherentes en tiempo real, el chat advirtió un posible episodio neurológico. En el hospital Shaare Zedek de Jerusalén confirmaron un mini derrame cerebral y hallaron un coágulo oculto en su corazón. #InteligenciaArtificial #ChatGPT #Medicina #HistoriaReal #Tecnologia #DatosCuriosos",
+      "platforms": {
+        "instagram": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "facebook": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "youtube": {
+          "hora": "18:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "tiktok": {
+          "hora": "20:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "orden": 10,
+      "fecha": "2026-12-25",
+      "dia": "Vie",
       "semana": 2,
       "slug": "61-victor-lustig-torre-eiffel",
       "titulo": "El hombre que vendió la Torre Eiffel entera como chatarra en 1925… y nadie lo denunció",
@@ -298,9 +370,45 @@
       }
     },
     {
-      "orden": 9,
-      "fecha": "2026-12-24",
-      "dia": "Jue",
+      "orden": 11,
+      "fecha": "2026-12-26",
+      "dia": "Sáb",
+      "semana": 2,
+      "slug": "85-gta-6-sin-pc-ni-online",
+      "titulo": "GTA VI salió por fin en noviembre de 2026… pero dejó afuera al PC y al modo online",
+      "pilar": "Pilar 13",
+      "tiktok_copy": "Después de más de diez años de espera, GTA VI llegó el 19 de noviembre de 2026… pero millones de jugadores en PC y fans del online se quedaron mirando desde afuera. Rockstar estrenó primero solo la campaña de Jason y Lucia en PS5 y Xbox Series para pulir dos consolas exactas, reservando el modo online para 2027 o después y dejando sin fecha la versión de computadora. #GTAVI #GTA6 #Videojuegos #RockstarGames #Gaming #Tendencias2026",
+      "platforms": {
+        "instagram": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "facebook": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "youtube": {
+          "hora": "18:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "tiktok": {
+          "hora": "20:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "orden": 12,
+      "fecha": "2026-12-27",
+      "dia": "Dom",
       "semana": 2,
       "slug": "08-pago-minimo-tarjeta",
       "titulo": "La trampa matemática del pago mínimo de la tarjeta",
@@ -334,9 +442,45 @@
       }
     },
     {
-      "orden": 10,
-      "fecha": "2026-12-25",
-      "dia": "Vie",
+      "orden": 13,
+      "fecha": "2026-12-28",
+      "dia": "Lun",
+      "semana": 2,
+      "slug": "74-doomsday-guerra-imax-dunesday",
+      "titulo": "El estreno más grande de la historia… sin una sola pantalla IMAX",
+      "pilar": "Pilar 11",
+      "tiktok_copy": "Avengers: Doomsday rompió el récord histórico de estreno en Estados Unidos con 365 millones… sin una sola pantalla IMAX. Al moverse al 18 de diciembre de 2026 chocó con la exclusividad IMAX de tres semanas de Warner para Dune: Parte Tres. Disney respondió creando su sello Infinity Vision en pantallas premium y facturó 77 millones lejos de IMAX. #AvengersDoomsday #Dune3 #IMAX #Taquilla #Cine #DatosCuriosos",
+      "platforms": {
+        "instagram": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "facebook": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "youtube": {
+          "hora": "18:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "tiktok": {
+          "hora": "20:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "orden": 14,
+      "fecha": "2026-12-29",
+      "dia": "Mar",
       "semana": 2,
       "slug": "62-caja-negra-naranja",
       "titulo": "Por qué las «cajas negras» de los aviones en realidad son naranja fosforescente",
@@ -370,158 +514,14 @@
       }
     },
     {
-      "orden": 11,
-      "fecha": "2026-12-26",
-      "dia": "Sáb",
-      "semana": 2,
-      "slug": "15-stanislav-petrov",
-      "titulo": "El hombre que detuvo la Tercera Guerra Mundial sin apretar un botón (1983)",
-      "pilar": "Pilar 3",
-      "tiktok_copy": "El 26 de septiembre de 1983, una computadora anunció 5 misiles nucleares… y un hombre decidió no creerle. Sígueme para más. #HistoriaReal #HechosReales #DatosHistoricos #SabiasQue #Curiosidades",
-      "platforms": {
-        "instagram": {
-          "hora": "13:30",
-          "status": "PENDIENTE",
-          "published_at": "",
-          "url": ""
-        },
-        "facebook": {
-          "hora": "13:30",
-          "status": "PENDIENTE",
-          "published_at": "",
-          "url": ""
-        },
-        "youtube": {
-          "hora": "18:00",
-          "status": "PENDIENTE",
-          "published_at": "",
-          "url": ""
-        },
-        "tiktok": {
-          "hora": "20:00",
-          "status": "PENDIENTE",
-          "published_at": "",
-          "url": ""
-        }
-      }
-    },
-    {
-      "orden": 12,
-      "fecha": "2026-12-27",
-      "dia": "Dom",
-      "semana": 2,
-      "slug": "63-torre-pisa-excavacion",
-      "titulo": "Salvaron la Torre de Pisa excavando del lado contrario al que se caía",
-      "pilar": "Pilar 10",
-      "tiktok_copy": "Para evitar que la Torre de Pisa se derrumbara, los ingenieros excavaron justo debajo del lado contrario al que se caía. En 1990 cerró al público con 5,5° de inclinación (4,5 metros fuera de eje). En 1999, el equipo de John Burland extrajo tierra poco a poco con 41 tubos bajo el lado norte, dejando que la propia gravedad enderezara la torre 45 centímetros sin tocar el sur. #IngenieriaCivil #TorreDePisa #Arquitectura #HistoriaReal #SabiasQue #DatosCuriosos",
-      "platforms": {
-        "instagram": {
-          "hora": "13:30",
-          "status": "PENDIENTE",
-          "published_at": "",
-          "url": ""
-        },
-        "facebook": {
-          "hora": "13:30",
-          "status": "PENDIENTE",
-          "published_at": "",
-          "url": ""
-        },
-        "youtube": {
-          "hora": "18:00",
-          "status": "PENDIENTE",
-          "published_at": "",
-          "url": ""
-        },
-        "tiktok": {
-          "hora": "20:00",
-          "status": "PENDIENTE",
-          "published_at": "",
-          "url": ""
-        }
-      }
-    },
-    {
-      "orden": 13,
-      "fecha": "2026-12-28",
-      "dia": "Lun",
-      "semana": 2,
-      "slug": "22-mito-10-cerebro",
-      "titulo": "El mito del 10% del cerebro (y qué hace de verdad mientras duermes)",
-      "pilar": "Pilar 4",
-      "tiktok_copy": "No, no usas solo el 10% de tu cerebro. Si fuera cierto, casi cualquier golpe daría igual. Sígueme para más. #Ciencia #MitosDesmentidos #Psicologia #SabiasQue #Curiosidades",
-      "platforms": {
-        "instagram": {
-          "hora": "13:30",
-          "status": "PENDIENTE",
-          "published_at": "",
-          "url": ""
-        },
-        "facebook": {
-          "hora": "13:30",
-          "status": "PENDIENTE",
-          "published_at": "",
-          "url": ""
-        },
-        "youtube": {
-          "hora": "18:00",
-          "status": "PENDIENTE",
-          "published_at": "",
-          "url": ""
-        },
-        "tiktok": {
-          "hora": "20:00",
-          "status": "PENDIENTE",
-          "published_at": "",
-          "url": ""
-        }
-      }
-    },
-    {
-      "orden": 14,
-      "fecha": "2026-12-29",
-      "dia": "Mar",
-      "semana": 2,
-      "slug": "64-efecto-espectador-multitud",
-      "titulo": "Por qué te ayudan menos cuando hay 50 personas mirando (Experimento del humo, 1968)",
-      "pilar": "Pilar 4",
-      "tiktok_copy": "Si te pasa algo grave en la calle, tienes menos probabilidades de recibir ayuda si hay cincuenta personas mirando que si solo hay una. En 1968, Bibb Latané y John Darley llenaron una sala de espera con humo falso: estando solos, el 75% salió a avisar; acompañados por dos actores pasivos, solo el 10% reaccionó. Se llama efecto espectador, y se rompe señalando directamente a una sola persona. #Psicologia #EfectoEspectador #MenteHumana #Curiosidades #SabiasQue #DatosCuriosos",
-      "platforms": {
-        "instagram": {
-          "hora": "13:30",
-          "status": "PENDIENTE",
-          "published_at": "",
-          "url": ""
-        },
-        "facebook": {
-          "hora": "13:30",
-          "status": "PENDIENTE",
-          "published_at": "",
-          "url": ""
-        },
-        "youtube": {
-          "hora": "18:00",
-          "status": "PENDIENTE",
-          "published_at": "",
-          "url": ""
-        },
-        "tiktok": {
-          "hora": "20:00",
-          "status": "PENDIENTE",
-          "published_at": "",
-          "url": ""
-        }
-      }
-    },
-    {
       "orden": 15,
       "fecha": "2026-12-30",
       "dia": "Mié",
       "semana": 3,
-      "slug": "49-contramanillar-moto",
-      "titulo": "El secreto físico de las motos: a alta velocidad, para doblar a la derecha giras el manillar a la izquierda",
-      "pilar": "Pilar 9",
-      "tiktok_copy": "Si vas rápido en moto y quieres doblar a la derecha… primero tienes que girar el manillar a la izquierda. Sígueme para más. #Motos #Carros #MecanicaAutomotriz #Ingenieria #SeguridadVial",
+      "slug": "76-ia-pergaminos-herculano",
+      "titulo": "La IA que leyó un libro quemado de hace 2,000 años sin abrirlo",
+      "pilar": "Pilar 12",
+      "tiktok_copy": "En Italia guardaban un rollo de carbón de hace dos mil años que se deshace en polvo apenas lo tocas… pero una inteligencia artificial logró leerlo entero sin abrirlo jamás. El Desafío del Vesubio escaneó el pergamino carbonizado con tomografía de rayos X 3D y entrenó modelos de IA para detectar el relieve microscópico de la tinta antigua, rescatando un tratado filosófico perdido del siglo II a. C. #InteligenciaArtificial #HistoriaReal #Arqueologia #Ciencia #Vesubio #DatosCuriosos",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -554,10 +554,10 @@
       "fecha": "2026-12-31",
       "dia": "Jue",
       "semana": 3,
-      "slug": "65-tapas-alcantarilla-redondas",
-      "titulo": "Por qué las tapas de alcantarilla son redondas (una cuadrada sería una trampa mortal)",
-      "pilar": "Pilar 1",
-      "tiktok_copy": "Si una tapa de alcantarilla fuera cuadrada, podría caerse dentro de su propio agujero y aplastar a quien trabaja abajo. Redonda, es geométricamente imposible. La diagonal de un cuadrado mide un 41% más que su lado, así que inclinada se cuela por su propio hueco. Un círculo tiene el mismo ancho en cualquier dirección: jamás cae adentro y, pesando más de 50 kilos, una sola persona puede moverla rodándola. #Geometria #Ingenieria #ComoFunciona #CienciaCotidiana #SabiasQue #DatosCuriosos",
+      "slug": "15-stanislav-petrov",
+      "titulo": "El hombre que detuvo la Tercera Guerra Mundial sin apretar un botón (1983)",
+      "pilar": "Pilar 3",
+      "tiktok_copy": "El 26 de septiembre de 1983, una computadora anunció 5 misiles nucleares… y un hombre decidió no creerle. Sígueme para más. #HistoriaReal #HechosReales #DatosHistoricos #SabiasQue #Curiosidades",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -590,10 +590,10 @@
       "fecha": "2027-01-01",
       "dia": "Vie",
       "semana": 3,
-      "slug": "02-gps-relatividad",
-      "titulo": "Cómo sabe tu GPS dónde estás (y por qué necesita a Einstein)",
-      "pilar": "Pilar 1",
-      "tiktok_copy": "Si Einstein se hubiera equivocado, tu GPS fallaría por 11 kilómetros cada día. Sígueme para más. #Ingenieria #ComoFunciona #CienciaCotidiana #DatosCuriosos #Tecnologia",
+      "slug": "84-artemis-2-record-lejos-tierra",
+      "titulo": "En abril de 2026 cuatro humanos volaron más lejos de la Tierra que nadie en la historia",
+      "pilar": "Pilar 13",
+      "tiktok_copy": "En abril de 2026 cuatro personas se asomaron por una ventanilla y vieron la cara oculta de la Luna con sus propios ojos… algo que ningún humano hacía desde hace más de medio siglo. Del 1 al 11 de abril de 2026, la misión Artemis II de la NASA llevó a Reid Wiseman, Victor Glover, Christina Koch y Jeremy Hansen alrededor de la Luna en la nave Orión, rompiendo el récord de distancia humana del Apolo 13. #Artemis2 #NASA #Espacio #Luna #Ciencia #Tendencias2026",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -626,10 +626,10 @@
       "fecha": "2027-01-02",
       "dia": "Sáb",
       "semana": 3,
-      "slug": "66-pastel-sin-huevo-efecto-ikea",
-      "titulo": "El pastel instantáneo que fracasó por ser «demasiado fácil» (El Efecto IKEA)",
-      "pilar": "Pilar 4",
-      "tiktok_copy": "En los años cincuenta crearon una mezcla de pastel que solo necesitaba agua… y fracasó precisamente porque era demasiado fácil. Cuando el psicólogo Ernest Dichter analizó por qué no se vendía, propuso quitar el huevo en polvo para obligar a romper un huevo fresco. Las ventas se dispararon: décadas después, Harvard bautizó este fenómeno como el Efecto IKEA. #Psicologia #EfectoIKEA #Marketing #HistoriaReal #SabiasQue #DatosCuriosos",
+      "slug": "63-torre-pisa-excavacion",
+      "titulo": "Salvaron la Torre de Pisa excavando del lado contrario al que se caía",
+      "pilar": "Pilar 10",
+      "tiktok_copy": "Para evitar que la Torre de Pisa se derrumbara, los ingenieros excavaron justo debajo del lado contrario al que se caía. En 1990 cerró al público con 5,5° de inclinación (4,5 metros fuera de eje). En 1999, el equipo de John Burland extrajo tierra poco a poco con 41 tubos bajo el lado norte, dejando que la propia gravedad enderezara la torre 45 centímetros sin tocar el sur. #IngenieriaCivil #TorreDePisa #Arquitectura #HistoriaReal #SabiasQue #DatosCuriosos",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -662,10 +662,10 @@
       "fecha": "2027-01-03",
       "dia": "Dom",
       "semana": 3,
-      "slug": "09-distancia-frenado",
-      "titulo": "Por qué ir al doble de velocidad no duplica tu frenada: la cuadruplica",
-      "pilar": "Pilar 2",
-      "tiktok_copy": "Si pasas de 50 a 100 km/h, no necesitas el doble de distancia para frenar… necesitas cuatro veces más. Sígueme para más. #DatosQueSalvan #Psicologia #SaludYCiencia #SabiasQue #Curiosidades",
+      "slug": "73-doomsday-27-sillas-directo",
+      "titulo": "Cómo 27 sillas vacías lograron 275 millones de vistas en internet",
+      "pilar": "Pilar 11",
+      "tiktok_copy": "En marzo de 2025, Marvel rompió su récord en internet sin una sola explosión: solo filmó sillas vacías durante más de cinco horas. En vez de publicar una lista que se lee en cinco segundos, revelaron el reparto de Avengers: Doomsday una silla cada diez minutos durante 5 horas y 27 minutos —incluyendo una silla diminuta para Paul Rudd— sumando 275 millones de vistas. #AvengersDoomsday #Marvel #Marketing #Cine #Viral #DatosCuriosos",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -698,10 +698,10 @@
       "fecha": "2027-01-04",
       "dia": "Lun",
       "semana": 3,
-      "slug": "67-togo-carrera-suero-alaska",
-      "titulo": "El perro olvidado que corrió 420 km en Alaska para salvar un pueblo entero (Togo, 1925)",
-      "pilar": "Pilar 3",
-      "tiktok_copy": "En el parque más famoso de Nueva York hay una estatua para Balto… pero casi nadie recuerda al perro que corrió casi cinco veces más lejos que él. Durante la epidemia de difteria en Nome en 1925, bajo tormentas de −46 °C, Togo —un husky de 12 años guiado por Leonhard Seppala— recorrió 420 kilómetros y cruzó el mar helado de Norton Sound horas antes de que el hielo se rompiera. Balto cruzó la meta final y ganó la fama; Togo hizo casi todo el milagro en silencio. #HistoriaReal #Togo #Alaska #Perros #SabiasQue #DatosCuriosos",
+      "slug": "22-mito-10-cerebro",
+      "titulo": "El mito del 10% del cerebro (y qué hace de verdad mientras duermes)",
+      "pilar": "Pilar 4",
+      "tiktok_copy": "No, no usas solo el 10% de tu cerebro. Si fuera cierto, casi cualquier golpe daría igual. Sígueme para más. #Ciencia #MitosDesmentidos #Psicologia #SabiasQue #Curiosidades",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -734,10 +734,10 @@
       "fecha": "2027-01-05",
       "dia": "Mar",
       "semana": 3,
-      "slug": "16-patente-cinturon",
-      "titulo": "La empresa que regaló un invento multimillonario para salvar un millón de vidas (1959)",
-      "pilar": "Pilar 3",
-      "tiktok_copy": "En 1959 inventaron algo que valía miles de millones… y lo regalaron gratis a su competencia. Sígueme para más. #HistoriaReal #HechosReales #DatosHistoricos #SabiasQue #Curiosidades",
+      "slug": "77-ia-leer-pensamiento-habla",
+      "titulo": "El implante con IA que convierte pensamientos silenciosos en voz y gestos faciales",
+      "pilar": "Pilar 12",
+      "tiktok_copy": "Una persona paralizada que no puede mover la boca ni emitir sonido acaba de mantener una conversación con voz natural y gestos faciales… sin pronunciar una sola palabra. Electrodos sobre la corteza motora captan los patrones eléctricos cuando el paciente intenta hablar o piensa una frase, y una IA los traduce en tiempo real en voz sintetizada, tono emocional y expresiones en un avatar digital. #InteligenciaArtificial #Neurociencia #Tecnologia #Medicina #Ciencia #SabiasQue",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -770,10 +770,10 @@
       "fecha": "2027-01-06",
       "dia": "Mié",
       "semana": 4,
-      "slug": "68-lobos-yellowstone-rios",
-      "titulo": "Cómo 31 lobos ayudaron a transformar hasta las orillas de los ríos en Yellowstone (1995)",
-      "pilar": "Pilar 6",
-      "tiktok_copy": "En 1995 liberaron lobos en un parque donde llevaban 70 años extintos. Nadie imaginaba que terminarían ayudando a cambiar hasta las orillas de los ríos. Al regresar 31 lobos a Yellowstone entre 1995 y 1996, los ciervos dejaron de pastar inmóviles en los valles expuestos. Volvieron a brotar sauces y álamos, regresaron los castores con sus presas naturales y las raíces fortalecieron las riberas. #Naturaleza #Yellowstone #Ecologia #Ciencia #SabiasQue #DatosCuriosos",
+      "slug": "64-efecto-espectador-multitud",
+      "titulo": "Por qué te ayudan menos cuando hay 50 personas mirando (Experimento del humo, 1968)",
+      "pilar": "Pilar 4",
+      "tiktok_copy": "Si te pasa algo grave en la calle, tienes menos probabilidades de recibir ayuda si hay cincuenta personas mirando que si solo hay una. En 1968, Bibb Latané y John Darley llenaron una sala de espera con humo falso: estando solos, el 75% salió a avisar; acompañados por dos actores pasivos, solo el 10% reaccionó. Se llama efecto espectador, y se rompe señalando directamente a una sola persona. #Psicologia #EfectoEspectador #MenteHumana #Curiosidades #SabiasQue #DatosCuriosos",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -806,10 +806,10 @@
       "fecha": "2027-01-07",
       "dia": "Jue",
       "semana": 4,
-      "slug": "23-tu-voz-grabada",
-      "titulo": "Por qué odias cómo suena tu propia voz en una nota de voz",
-      "pilar": "Pilar 4",
-      "tiktok_copy": "Tu voz en un audio no suena rara. Así te escucha todo el mundo… menos tú. Sígueme para más. #Ciencia #MitosDesmentidos #Psicologia #SabiasQue #Curiosidades",
+      "slug": "86-la-odisea-nolan-imax-barco-real",
+      "titulo": "Christopher Nolan agotó funciones a las 3 a. m. con un poema de hace 3,000 años y un barco real",
+      "pilar": "Pilar 13",
+      "tiktok_copy": "Nadie apostaba a que una película de casi tres horas basada en un poema griego de hace tres mil años agotaría boletos a las tres de la madrugada… y superaría los 1,800 millones. Christopher Nolan filmó La Odisea cien por ciento con cámaras IMAX de 70 mm en siete países y navegó mar abierto en un barco real llamado Draken, recaudando más de 550 millones solo en salas IMAX. #LaOdisea #ChristopherNolan #IMAX #Cine #HistoriaDelCine #Tendencias2026",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -842,10 +842,10 @@
       "fecha": "2027-01-08",
       "dia": "Vie",
       "semana": 4,
-      "slug": "69-mapa-mercator-tamano-real",
-      "titulo": "El mapa que te engañó toda tu vida: por qué África es 14 veces más grande que Groenlandia",
-      "pilar": "Pilar 6",
-      "tiktok_copy": "El mapa que viste toda tu vida te ha estado engañando: Groenlandia parece igual de grande que África, cuando África es catorce veces mayor. En 1569, Gerardus Mercator diseñó esa proyección para marineros, no para comparar tamaños: conservaba exactos los ángulos para navegar en línea recta con brújula. El precio de aplanar una esfera fue inflar los polos. #Geografia #Cartografia #MapaMercator #CuriosidadesDelMundo #SabiasQue #DatosCuriosos",
+      "slug": "49-contramanillar-moto",
+      "titulo": "El secreto físico de las motos: a alta velocidad, para doblar a la derecha giras el manillar a la izquierda",
+      "pilar": "Pilar 9",
+      "tiktok_copy": "Si vas rápido en moto y quieres doblar a la derecha… primero tienes que girar el manillar a la izquierda. Sígueme para más. #Motos #Carros #MecanicaAutomotriz #Ingenieria #SeguridadVial",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -878,10 +878,10 @@
       "fecha": "2027-01-09",
       "dia": "Sáb",
       "semana": 4,
-      "slug": "29-relampago-catatumbo",
-      "titulo": "El lugar de Venezuela donde caen relámpagos casi todas las noches del año (Relámpago del Catatumbo)",
-      "pilar": "Pilar 5",
-      "tiktok_copy": "En Venezuela existe un rincón donde el cielo se enciende con miles de rayos… casi todas las noches. Sígueme para más. #Venezuela #CienciaVenezuela #Ingenieria #Naturaleza #DatosCuriosos",
+      "slug": "75-doomsday-actores-escenas-cortadas",
+      "titulo": "Por qué los actores de Avengers: Doomsday grabaron sus escenas sin saber de qué trataba la película",
+      "pilar": "Pilar 11",
+      "tiktok_copy": "Varios actores famosos de Avengers: Doomsday entraron al estudio, grabaron sus peleas frente a pantallas gigantes… y salieron sin tener idea de qué trataba la película. Para evitar filtraciones al cruzar Vengadores, Cuatro Fantásticos y X-Men, Marvel dividió el rodaje en compartimentos cerrados con guiones cambiantes y recortó escenas enteras en edición. #AvengersDoomsday #Marvel #MCU #Cine #DetrasDeCamaras #DatosCuriosos",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -914,10 +914,10 @@
       "fecha": "2027-01-10",
       "dia": "Dom",
       "semana": 4,
-      "slug": "50-casco-moto-eps",
-      "titulo": "Por qué un casco de moto sirve para un solo golpe fuerte aunque por fuera parezca intacto",
-      "pilar": "Pilar 9",
-      "tiktok_copy": "Tu casco de moto puede verse nuevo por fuera después de una caída… y estar completamente inservible por dentro. Sígueme para más. #Motos #Carros #MecanicaAutomotriz #Ingenieria #SeguridadVial",
+      "slug": "65-tapas-alcantarilla-redondas",
+      "titulo": "Por qué las tapas de alcantarilla son redondas (una cuadrada sería una trampa mortal)",
+      "pilar": "Pilar 1",
+      "tiktok_copy": "Si una tapa de alcantarilla fuera cuadrada, podría caerse dentro de su propio agujero y aplastar a quien trabaja abajo. Redonda, es geométricamente imposible. La diagonal de un cuadrado mide un 41% más que su lado, así que inclinada se cuela por su propio hueco. Un círculo tiene el mismo ancho en cualquier dirección: jamás cae adentro y, pesando más de 50 kilos, una sola persona puede moverla rodándola. #Geometria #Ingenieria #ComoFunciona #CienciaCotidiana #SabiasQue #DatosCuriosos",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -950,10 +950,10 @@
       "fecha": "2027-01-11",
       "dia": "Lun",
       "semana": 4,
-      "slug": "03-codigo-barras",
-      "titulo": "El código de barras no lee las rayas negras, lee lo blanco",
-      "pilar": "Pilar 1",
-      "tiktok_copy": "Llevas toda tu vida viendo códigos de barras al revés: el láser no lee lo negro. Sígueme para más. #Ingenieria #ComoFunciona #CienciaCotidiana #DatosCuriosos #Tecnologia",
+      "slug": "78-ia-idioma-ballenas-ceti",
+      "titulo": "La IA que descubrió algo parecido a «vocales» en el idioma de los cachalotes",
+      "pilar": "Pilar 12",
+      "tiktok_copy": "Durante décadas creímos que los chasquidos de los cachalotes eran simples ruidos tipo morse… hasta que una IA escuchó millones de grabaciones y encontró algo parecido a vocales. El proyecto científico CETI grabó millones de codas con hidrófonos y robots submarinos; al analizarlas con aprendizaje automático, descubrió patrones de ritmo, tono y variaciones fonéticas propias de cada clan. #InteligenciaArtificial #Ballenas #Oceano #Ciencia #Naturaleza #SabiasQue",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -986,10 +986,10 @@
       "fecha": "2027-01-12",
       "dia": "Mar",
       "semana": 4,
-      "slug": "10-cloro-mezclas",
-      "titulo": "Por qué jamás debes mezclar cloro con vinagre o amoníaco",
-      "pilar": "Pilar 2",
-      "tiktok_copy": "Dos limpiadores inofensivos en tu cocina pueden fabricar un gas tóxico en segundos. Sígueme para más. #DatosQueSalvan #Psicologia #SaludYCiencia #SabiasQue #Curiosidades",
+      "slug": "02-gps-relatividad",
+      "titulo": "Cómo sabe tu GPS dónde estás (y por qué necesita a Einstein)",
+      "pilar": "Pilar 1",
+      "tiktok_copy": "Si Einstein se hubiera equivocado, tu GPS fallaría por 11 kilómetros cada día. Sígueme para más. #Ingenieria #ComoFunciona #CienciaCotidiana #DatosCuriosos #Tecnologia",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -1022,10 +1022,10 @@
       "fecha": "2027-01-13",
       "dia": "Mié",
       "semana": 5,
-      "slug": "17-palacio-cartero",
-      "titulo": "El cartero que construyó un palacio durante 33 años con piedras de su ruta (1879)",
-      "pilar": "Pilar 3",
-      "tiktok_copy": "Se tropezó con una piedra rara repartiendo cartas… y pasó 33 años construyendo un palacio. Sígueme para más. #HistoriaReal #HechosReales #DatosHistoricos #SabiasQue #Curiosidades",
+      "slug": "87-toy-story-5-villano-tablet",
+      "titulo": "El villano más difícil de Toy Story 5 no es un muñeco: es una tablet",
+      "pilar": "Pilar 13",
+      "tiktok_copy": "Durante treinta años los juguetes de Toy Story vencieron a niños crueles y osos dictadores… pero en 2026 enfrentaron a un enemigo que ningún juguete puede golpear: una tablet. En Toy Story 5, Woody y Buzz compiten contra Lilypad, una tableta que acapara la atención de Bonnie. El dilema conectó con padres e hijos y logró 312 millones en su estreno global, récord de la saga. #ToyStory5 #Pixar #Cine #Animacion #Tendencias2026 #DatosCuriosos",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -1058,10 +1058,10 @@
       "fecha": "2027-01-14",
       "dia": "Jue",
       "semana": 5,
-      "slug": "24-tiempo-mas-rapido",
-      "titulo": "Por qué los años parecen pasar más rápido cuando creces",
+      "slug": "66-pastel-sin-huevo-efecto-ikea",
+      "titulo": "El pastel instantáneo que fracasó por ser «demasiado fácil» (El Efecto IKEA)",
       "pilar": "Pilar 4",
-      "tiktok_copy": "Cuando eras niño, un verano parecía eterno. Hoy un año se te va en un parpadeo. Sígueme para más. #Ciencia #MitosDesmentidos #Psicologia #SabiasQue #Curiosidades",
+      "tiktok_copy": "En los años cincuenta crearon una mezcla de pastel que solo necesitaba agua… y fracasó precisamente porque era demasiado fácil. Cuando el psicólogo Ernest Dichter analizó por qué no se vendía, propuso quitar el huevo en polvo para obligar a romper un huevo fresco. Las ventas se dispararon: décadas después, Harvard bautizó este fenómeno como el Efecto IKEA. #Psicologia #EfectoIKEA #Marketing #HistoriaReal #SabiasQue #DatosCuriosos",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -1094,10 +1094,10 @@
       "fecha": "2027-01-15",
       "dia": "Vie",
       "semana": 5,
-      "slug": "30-salto-angel-niebla",
-      "titulo": "Por qué el agua del Salto Ángel se convierte en niebla antes de tocar el suelo",
-      "pilar": "Pilar 5",
-      "tiktok_copy": "La cascada más alta del planeta está en Venezuela… y es tan alta que el agua se vuelve nube a mitad de camino. Sígueme para más. #Venezuela #CienciaVenezuela #Ingenieria #Naturaleza #DatosCuriosos",
+      "slug": "72-doomsday-sin-guion-terminado",
+      "titulo": "Gastaron cerca de $400 millones en Avengers: Doomsday… y grabaron sin guion terminado",
+      "pilar": "Pilar 11",
+      "tiktok_copy": "Marvel gastó cerca de cuatrocientos millones de dólares en Avengers: Doomsday… y encendió las cámaras sin tener el guion terminado. Coordinar agendas imposibles obligó a rodar escenas sueltas primero, pausar en 2025 para reescribir —pagando 100 mil dólares mensuales por estrella en mansiones británicas— y mover el estreno a diciembre de 2026. #AvengersDoomsday #Marvel #Hollywood #Cine #Produccion #DatosCuriosos",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -1130,10 +1130,10 @@
       "fecha": "2027-01-16",
       "dia": "Sáb",
       "semana": 5,
-      "slug": "35-autopista-edificio-japon",
-      "titulo": "El edificio de Japón que tiene una autopista atravesando sus pisos 5, 6 y 7 (Gate Tower Building, Osaka)",
-      "pilar": "Pilar 6",
-      "tiktok_copy": "En Japón no se pusieron de acuerdo entre hacer un edificio o una autopista… así que construyeron ambos en el mismo lugar. Sígueme para más. #Geografia #CuriosidadesDelMundo #Ingenieria #Arquitectura #SabiasQue",
+      "slug": "09-distancia-frenado",
+      "titulo": "Por qué ir al doble de velocidad no duplica tu frenada: la cuadruplica",
+      "pilar": "Pilar 2",
+      "tiktok_copy": "Si pasas de 50 a 100 km/h, no necesitas el doble de distancia para frenar… necesitas cuatro veces más. Sígueme para más. #DatosQueSalvan #Psicologia #SaludYCiencia #SabiasQue #Curiosidades",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -1166,10 +1166,10 @@
       "fecha": "2027-01-17",
       "dia": "Dom",
       "semana": 5,
-      "slug": "44-mario-nubes-arbustos",
-      "titulo": "El truco genial de Nintendo para meter Super Mario Bros. en menos memoria que una foto de hoy (1985)",
-      "pilar": "Pilar 8",
-      "tiktok_copy": "Todo Super Mario Bros. cabía en 40 kilobytes: menos que una sola foto de tu celular. ¿Cómo lo lograron? Sígueme para más. #Videojuegos #GamingRetro #HistoriaGaming #Programacion #Curiosidades",
+      "slug": "79-ia-clima-gencast-ocho-minutos",
+      "titulo": "La IA que predice el clima de todo el planeta en 8 minutos mejor que supercomputadoras",
+      "pilar": "Pilar 12",
+      "tiktok_copy": "Predecir el clima del planeta para quince días suele exigir edificios llenos de supercomputadoras durante horas… pero una IA lo hace en ocho minutos con un solo chip. GenCast de Google DeepMind estudió décadas de historia atmosférica con modelos de difusión y grafos, generando pronósticos globales a 15 días en 8 minutos y superando sistemas clásicos en huracanes y eventos extremos. #InteligenciaArtificial #DeepMind #Clima #Ciencia #Tecnologia #SabiasQue",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -1202,10 +1202,10 @@
       "fecha": "2027-01-18",
       "dia": "Lun",
       "semana": 5,
-      "slug": "51-diferencial-carro",
-      "titulo": "El engranaje genial que permite que tu carro doble sin patinar (el diferencial)",
-      "pilar": "Pilar 9",
-      "tiktok_copy": "Cuando doblas una esquina en tu carro, las ruedas de afuera giran más rápido que las de adentro. ¿Cómo no se rompe el eje? Sígueme para más. #Motos #Carros #MecanicaAutomotriz #Ingenieria #SeguridadVial",
+      "slug": "67-togo-carrera-suero-alaska",
+      "titulo": "El perro olvidado que corrió 420 km en Alaska para salvar un pueblo entero (Togo, 1925)",
+      "pilar": "Pilar 3",
+      "tiktok_copy": "En el parque más famoso de Nueva York hay una estatua para Balto… pero casi nadie recuerda al perro que corrió casi cinco veces más lejos que él. Durante la epidemia de difteria en Nome en 1925, bajo tormentas de −46 °C, Togo —un husky de 12 años guiado por Leonhard Seppala— recorrió 420 kilómetros y cruzó el mar helado de Norton Sound horas antes de que el hielo se rompiera. Balto cruzó la meta final y ganó la fama; Togo hizo casi todo el milagro en silencio. #HistoriaReal #Togo #Alaska #Perros #SabiasQue #DatosCuriosos",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -1238,10 +1238,10 @@
       "fecha": "2027-01-19",
       "dia": "Mar",
       "semana": 5,
-      "slug": "04-airbag-30ms",
-      "titulo": "Cómo se infla un airbag más rápido que un parpadeo",
-      "pilar": "Pilar 1",
-      "tiktok_copy": "Un parpadeo dura 300 milisegundos. Un airbag se infla en diez veces menos. Sígueme para más. #Ingenieria #ComoFunciona #CienciaCotidiana #DatosCuriosos #Tecnologia",
+      "slug": "88-robot-humanoide-media-maraton",
+      "titulo": "El día que un robot humanoide autónomo salió a correr una media maratón real",
+      "pilar": "Pilar 13",
+      "tiktok_copy": "Hace apenas unos años, si un robot intentaba subir un escalón necesitaba cables colgados del techo… pero en 2026 un humanoide salió a correr veintiún kilómetros reales. Baterías más densas, actuadores eléctricos precisos y algoritmos de IA que corrigen el equilibrio cientos de veces por segundo permitieron a humanoides autónomos completar pruebas de resistencia de media maratón. #Robotica #InteligenciaArtificial #Robots #Tecnologia #Ingenieria #Tendencias2026",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -1274,10 +1274,10 @@
       "fecha": "2027-01-20",
       "dia": "Mié",
       "semana": 6,
-      "slug": "11-detectar-acv",
-      "titulo": "La prueba de 10 segundos que puede salvar a alguien de un derrame",
-      "pilar": "Pilar 2",
-      "tiktok_copy": "Si ves a alguien confundido de repente, hazle estas tres pruebas en 10 segundos. Sígueme para más. #DatosQueSalvan #Psicologia #SaludYCiencia #SabiasQue #Curiosidades",
+      "slug": "16-patente-cinturon",
+      "titulo": "La empresa que regaló un invento multimillonario para salvar un millón de vidas (1959)",
+      "pilar": "Pilar 3",
+      "tiktok_copy": "En 1959 inventaron algo que valía miles de millones… y lo regalaron gratis a su competencia. Sígueme para más. #HistoriaReal #HechosReales #DatosHistoricos #SabiasQue #Curiosidades",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -1310,10 +1310,10 @@
       "fecha": "2027-01-21",
       "dia": "Jue",
       "semana": 6,
-      "slug": "18-agloe-pueblo-falso",
-      "titulo": "La ciudad falsa que inventaron para atrapar copiones… y se volvió real (1930s)",
-      "pilar": "Pilar 3",
-      "tiktok_copy": "Dos cartógrafos inventaron un pueblo falso en un mapa. Años después, alguien construyó una tienda ahí. Sígueme para más. #HistoriaReal #HechosReales #DatosHistoricos #SabiasQue #Curiosidades",
+      "slug": "95-xmen-regreso-26-anos-doomsday",
+      "titulo": "Los actores de X-Men del año 2000 volvieron al cine 26 años después en Avengers: Doomsday",
+      "pilar": "Pilar 11",
+      "tiktok_copy": "Cuando se estrenó X-Men en el año 2000 casi nadie llevaba un teléfono inteligente… pero veintiséis años después, varios de esos mismos actores volvieron a ponerse el traje en Avengers: Doomsday. En lugar de reiniciar a los mutantes con caras nuevas, Marvel reunió a leyendas originales como Patrick Stewart, Ian McKellen, James Marsden, Rebecca Romijn, Alan Cumming y Kelsey Grammer frente a los Vengadores. #XMen #AvengersDoomsday #Marvel #Superheroes #Cine #Nostalgia",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -1346,10 +1346,10 @@
       "fecha": "2027-01-22",
       "dia": "Vie",
       "semana": 6,
-      "slug": "25-sesgo-superviviente",
-      "titulo": "Por qué reforzaron las partes SIN balas de los aviones (sesgo del superviviente)",
-      "pilar": "Pilar 4",
-      "tiktok_copy": "En la guerra querían blindar donde los aviones tenían más agujeros… y un matemático dijo: haz lo contrario. Sígueme para más. #Ciencia #MitosDesmentidos #Psicologia #SabiasQue #Curiosidades",
+      "slug": "68-lobos-yellowstone-rios",
+      "titulo": "Cómo 31 lobos ayudaron a transformar hasta las orillas de los ríos en Yellowstone (1995)",
+      "pilar": "Pilar 6",
+      "tiktok_copy": "En 1995 liberaron lobos en un parque donde llevaban 70 años extintos. Nadie imaginaba que terminarían ayudando a cambiar hasta las orillas de los ríos. Al regresar 31 lobos a Yellowstone entre 1995 y 1996, los ciervos dejaron de pastar inmóviles en los valles expuestos. Volvieron a brotar sauces y álamos, regresaron los castores con sus presas naturales y las raíces fortalecieron las riberas. #Naturaleza #Yellowstone #Ecologia #Ciencia #SabiasQue #DatosCuriosos",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -1382,10 +1382,10 @@
       "fecha": "2027-01-23",
       "dia": "Sáb",
       "semana": 6,
-      "slug": "31-bisturi-diamante-venezuela",
-      "titulo": "El venezolano que inventó el bisturí de diamante que hoy usan cirujanos y científicos del mundo (Humberto Fernández-Morán)",
-      "pilar": "Pilar 5",
-      "tiktok_copy": "Uno de los instrumentos más afilados de la ciencia moderna no salió de Europa ni de Japón… lo inventó un venezolano. Sígueme para más. #Venezuela #CienciaVenezuela #Ingenieria #Naturaleza #DatosCuriosos",
+      "slug": "80-ia-chips-en-el-espacio-suncatcher",
+      "titulo": "Por qué Google está probando lanzar chips de IA al espacio exterior",
+      "pilar": "Pilar 12",
+      "tiktok_copy": "Los centros de datos de IA consumen tanta electricidad y agua fría en la Tierra que Google empezó a probar un plan de ciencia ficción: lanzar sus chips al espacio exterior. Con el Proyecto Suncatcher, Google Research estudia satélites solares con chips TPU en órbita, donde la luz solar es casi continua y no se gasta agua terrestre para enfriar, probando protección contra radiación cósmica. #InteligenciaArtificial #Google #Espacio #Tecnologia #Ingenieria #Ciencia",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -1418,10 +1418,10 @@
       "fecha": "2027-01-24",
       "dia": "Dom",
       "semana": 6,
-      "slug": "36-boveda-semillas-svalbard",
-      "titulo": "La bóveda subterránea en el Ártico que guarda las semillas de toda la humanidad (Svalbard, Noruega)",
-      "pilar": "Pilar 6",
-      "tiktok_copy": "A mil kilómetros del Polo Norte existe una caja fuerte bajo hielo con el respaldo de toda la comida del planeta. Sígueme para más. #Geografia #CuriosidadesDelMundo #Ingenieria #Arquitectura #SabiasQue",
+      "slug": "23-tu-voz-grabada",
+      "titulo": "Por qué odias cómo suena tu propia voz en una nota de voz",
+      "pilar": "Pilar 4",
+      "tiktok_copy": "Tu voz en un audio no suena rara. Así te escucha todo el mundo… menos tú. Sígueme para más. #Ciencia #MitosDesmentidos #Psicologia #SabiasQue #Curiosidades",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -1454,10 +1454,10 @@
       "fecha": "2027-01-25",
       "dia": "Lun",
       "semana": 6,
-      "slug": "45-niebla-silent-hill",
-      "titulo": "La famosa niebla de Silent Hill no era para dar miedo… era para ocultar una limitación técnica (1999)",
-      "pilar": "Pilar 8",
-      "tiktok_copy": "La niebla más aterradora de los videojuegos no nació para asustarte… nació porque la consola no podía con el mapa. Sígueme para más. #Videojuegos #GamingRetro #HistoriaGaming #Programacion #Curiosidades",
+      "slug": "89-videojuegos-npc-ia-infinitos",
+      "titulo": "Por qué los personajes secundarios de los videojuegos ya no repiten la misma frase",
+      "pilar": "Pilar 13",
+      "tiktok_copy": "Durante cuarenta años podías hablar cien veces con el mismo aldeano de un videojuego y siempre repetía la misma frase… pero en 2026 esa regla empezó a romperse. Al integrar IA generativa directamente dentro de los mundos virtuales, los NPC ya improvisan diálogos, recuerdan tus decisiones y adaptan las misiones en tiempo real según cómo juegas. #Videojuegos #InteligenciaArtificial #Gaming #NPC #Tecnologia #Tendencias2026",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -1490,10 +1490,10 @@
       "fecha": "2027-01-26",
       "dia": "Mar",
       "semana": 6,
-      "slug": "52-frenos-abs-carro",
-      "titulo": "Por qué los frenos ABS hacen vibrar el pedal (y por qué nunca debes soltarlo)",
-      "pilar": "Pilar 9",
-      "tiktok_copy": "Si frenas de emergencia y sientes el pedal temblando fuerte, no está roto: está intentando salvarte la vida. Sígueme para más. #Motos #Carros #MecanicaAutomotriz #Ingenieria #SeguridadVial",
+      "slug": "69-mapa-mercator-tamano-real",
+      "titulo": "El mapa que te engañó toda tu vida: por qué África es 14 veces más grande que Groenlandia",
+      "pilar": "Pilar 6",
+      "tiktok_copy": "El mapa que viste toda tu vida te ha estado engañando: Groenlandia parece igual de grande que África, cuando África es catorce veces mayor. En 1569, Gerardus Mercator diseñó esa proyección para marineros, no para comparar tamaños: conservaba exactos los ángulos para navegar en línea recta con brújula. El precio de aplanar una esfera fue inflar los polos. #Geografia #Cartografia #MapaMercator #CuriosidadesDelMundo #SabiasQue #DatosCuriosos",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -1526,10 +1526,10 @@
       "fecha": "2027-01-27",
       "dia": "Mié",
       "semana": 7,
-      "slug": "05-barcos-acero",
-      "titulo": "Por qué un barco de 200.000 toneladas de acero no se hunde",
-      "pilar": "Pilar 1",
-      "tiktok_copy": "Tiras un tornillo de acero al mar y se hunde. Tiras un crucero entero y flota. Sígueme para más. #Ingenieria #ComoFunciona #CienciaCotidiana #DatosCuriosos #Tecnologia",
+      "slug": "90-spiderman-brand-new-day-mil-millones-7-dias",
+      "titulo": "Spider-Man: Brand New Day ganó 1,000 millones en 7 días y arrasó 2026",
+      "pilar": "Pilar 11",
+      "tiktok_copy": "El superhéroe al que todo su universo había olvidado logró algo imposible de olvidar en taquilla: recaudar mil millones de dólares en apenas siete días. Estrenada el 31 de julio de 2026 con Tom Holland y dirección de Destin Daniel Cretton, la historia de un Peter Parker completamente solo recaudó 2,540 millones globales y coronó la taquilla de 2026. #SpiderMan #Marvel #Taquilla #Superheroes #Cine #Tendencias2026",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -1562,10 +1562,10 @@
       "fecha": "2027-01-28",
       "dia": "Jue",
       "semana": 7,
-      "slug": "12-efecto-senuelo",
-      "titulo": "Por qué existe el vaso mediano en el cine (efecto señuelo)",
-      "pilar": "Pilar 2",
-      "tiktok_copy": "El tamaño mediano en el cine no está hecho para que lo compres: existe para manipularte. Sígueme para más. #DatosQueSalvan #Psicologia #SaludYCiencia #SabiasQue #Curiosidades",
+      "slug": "29-relampago-catatumbo",
+      "titulo": "El lugar de Venezuela donde caen relámpagos casi todas las noches del año (Relámpago del Catatumbo)",
+      "pilar": "Pilar 5",
+      "tiktok_copy": "En Venezuela existe un rincón donde el cielo se enciende con miles de rayos… casi todas las noches. Sígueme para más. #Venezuela #CienciaVenezuela #Ingenieria #Naturaleza #DatosCuriosos",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -1598,10 +1598,10 @@
       "fecha": "2027-01-29",
       "dia": "Vie",
       "semana": 7,
-      "slug": "19-error-nasa-marte",
-      "titulo": "La sonda de 125 millones que la NASA perdió por confundir libras y newtons (1999)",
-      "pilar": "Pilar 3",
-      "tiktok_copy": "En 1999 la NASA estrelló una nave de 125 millones en Marte por una conversión de escuela. Sígueme para más. #HistoriaReal #HechosReales #DatosHistoricos #SabiasQue #Curiosidades",
+      "slug": "81-ia-atlas-robot-fabrica-hyundai",
+      "titulo": "El robot de las volteretas virales ya trabaja turno real en una fábrica de autos",
+      "pilar": "Pilar 12",
+      "tiktok_copy": "Durante años todo internet vio al robot Atlas hacer volteretas en un laboratorio… hasta que en 2026 dejó el gimnasio para fichar turno real en una fábrica de autos. Boston Dynamics jubiló el modelo hidráulico y creó un Atlas cien por ciento eléctrico con 56 grados de libertad, que ya realiza pruebas piloto reales ordenando piezas en la planta de Hyundai en Georgia. #Atlas #BostonDynamics #Robotica #InteligenciaArtificial #Ingenieria #Tecnologia",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -1634,10 +1634,10 @@
       "fecha": "2027-01-30",
       "dia": "Sáb",
       "semana": 7,
-      "slug": "26-antibioticos-virus",
-      "titulo": "Por qué tomar antibióticos para un resfriado crea superbacterias",
-      "pilar": "Pilar 4",
-      "tiktok_copy": "Tomar antibióticos para un resfriado viral es como dispararle a un fantasma… y entrenar al enemigo. Sígueme para más. #Ciencia #MitosDesmentidos #Psicologia #SabiasQue #Curiosidades",
+      "slug": "50-casco-moto-eps",
+      "titulo": "Por qué un casco de moto sirve para un solo golpe fuerte aunque por fuera parezca intacto",
+      "pilar": "Pilar 9",
+      "tiktok_copy": "Tu casco de moto puede verse nuevo por fuera después de una caída… y estar completamente inservible por dentro. Sígueme para más. #Motos #Carros #MecanicaAutomotriz #Ingenieria #SeguridadVial",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -1670,10 +1670,10 @@
       "fecha": "2027-01-31",
       "dia": "Dom",
       "semana": 7,
-      "slug": "32-cueva-guacharo-ecolocalizacion",
-      "titulo": "El pájaro venezolano que navega en oscuridad total usando sonar como un murciélago (El Guácharo)",
-      "pilar": "Pilar 5",
-      "tiktok_copy": "En una cueva de Venezuela vive un pájaro que vuela en oscuridad total usando sonar… como un submarino. Sígueme para más. #Venezuela #CienciaVenezuela #Ingenieria #Naturaleza #DatosCuriosos",
+      "slug": "91-sony-rechazo-todo-marvel-25-millones",
+      "titulo": "Sony pudo comprar a todos los Vengadores por 25 millones en 1998… y dijo que a nadie le importaban",
+      "pilar": "Pilar 11",
+      "tiktok_copy": "En 1998, Sony tuvo sobre la mesa los derechos de cine de Iron Man, Thor, Black Panther y casi todo Marvel por apenas 25 millones de dólares… y los rechazó. Tras salir de la bancarrota, Marvel ofreció el catálogo completo por 25 millones, pero Sony dijo que a nadie le importaban los demás personajes y solo compró a Spider-Man por 10 millones. #Marvel #Sony #SpiderMan #HistoriaDelCine #Superheroes #DatosCuriosos",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -1706,10 +1706,10 @@
       "fecha": "2027-02-01",
       "dia": "Lun",
       "semana": 7,
-      "slug": "37-isla-faisanes-frontera",
-      "titulo": "La isla entre España y Francia que cambia de país cada 6 meses (Isla de los Faisanes)",
-      "pilar": "Pilar 6",
-      "tiktok_copy": "Existe una pequeña isla en Europa que durante seis meses es España… y los otros seis es Francia. Sígueme para más. #Geografia #CuriosidadesDelMundo #Ingenieria #Arquitectura #SabiasQue",
+      "slug": "03-codigo-barras",
+      "titulo": "El código de barras no lee las rayas negras, lee lo blanco",
+      "pilar": "Pilar 1",
+      "tiktok_copy": "Llevas toda tu vida viendo códigos de barras al revés: el láser no lee lo negro. Sígueme para más. #Ingenieria #ComoFunciona #CienciaCotidiana #DatosCuriosos #Tecnologia",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -1742,10 +1742,10 @@
       "fecha": "2027-02-02",
       "dia": "Mar",
       "semana": 7,
-      "slug": "46-space-invaders-velocidad",
-      "titulo": "Por qué Space Invaders se aceleraba mientras matabas enemigos (fue un accidente de hardware, 1978)",
-      "pilar": "Pilar 8",
-      "tiktok_copy": "La primera curva de dificultad en los videojuegos no fue programada… fue un procesador que se quedó sin aire. Sígueme para más. #Videojuegos #GamingRetro #HistoriaGaming #Programacion #Curiosidades",
+      "slug": "82-ia-agentes-usan-tu-computadora",
+      "titulo": "El gran salto de la IA en 2026: dejó de chatear para operar computadoras por sí sola",
+      "pilar": "Pilar 12",
+      "tiktok_copy": "Hasta hace poco la inteligencia artificial solo escribía consejos dentro de un chat… pero en 2026 aprendió a mover el ratón, abrir programas y terminar tareas enteras por sí sola. Con bucles de razonamiento y verificación, los agentes de IA ya navegan la web, editan proyectos completos de código, ejecutan pruebas automáticas y corrigen sus propios fallos antes de entregar el resultado. #InteligenciaArtificial #AgentesIA #Tecnologia #Productividad #Futuro #Tendencias2026",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -1778,10 +1778,10 @@
       "fecha": "2027-02-03",
       "dia": "Mié",
       "semana": 8,
-      "slug": "53-turbo-motor-carro",
-      "titulo": "Cómo un turbo saca más potencia usando el humo que tu motor iba a botar",
-      "pilar": "Pilar 9",
-      "tiktok_copy": "Un turbo no crea potencia de la nada: recicla el gas caliente que tu carro estaba a punto de desperdiciar. Sígueme para más. #Motos #Carros #MecanicaAutomotriz #Ingenieria #SeguridadVial",
+      "slug": "10-cloro-mezclas",
+      "titulo": "Por qué jamás debes mezclar cloro con vinagre o amoníaco",
+      "pilar": "Pilar 2",
+      "tiktok_copy": "Dos limpiadores inofensivos en tu cocina pueden fabricar un gas tóxico en segundos. Sígueme para más. #DatosQueSalvan #Psicologia #SaludYCiencia #SabiasQue #Curiosidades",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -1814,10 +1814,10 @@
       "fecha": "2027-02-04",
       "dia": "Jue",
       "semana": 8,
-      "slug": "56-ventanas-avion-redondas",
-      "titulo": "Por qué las ventanas de los aviones son redondas y no cuadradas (la lección fatal de 1954)",
-      "pilar": "Pilar 10",
-      "tiktok_copy": "Las ventanas de los aviones no son redondas por estética: cuando eran cuadradas, los aviones se partían en el aire. Sígueme para más. #Arquitectura #IngenieriaCivil #Ciencia #SabiasQue #Maravillas",
+      "slug": "92-deadpool-video-filtrado-ryan-reynolds",
+      "titulo": "El video «robado» de 2 minutos que obligó a Hollywood a hacer Deadpool",
+      "pilar": "Pilar 11",
+      "tiktok_copy": "Una de las sagas de superhéroes más exitosas de Hollywood estuvo encerrada en un cajón durante años… hasta que un misterioso video de dos minutos se filtró en internet. Fox rechazó financiar Deadpool incluso tras ver la prueba CGI de 2012, hasta que en la Comic-Con de 2014 el clip apareció en línea y desató una locura mundial. Diez años después, Ryan Reynolds confesó que él mismo lo filtró. #Deadpool #RyanReynolds #Marvel #Cine #Superheroes #HistoriaReal",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -1850,10 +1850,10 @@
       "fecha": "2027-02-05",
       "dia": "Vie",
       "semana": 8,
-      "slug": "06-cables-submarinos",
-      "titulo": "Tu WhatsApp no viaja por satélite, cruza el fondo del océano",
-      "pilar": "Pilar 1",
-      "tiktok_copy": "Casi nadie sabe que el 99% de internet no está en las nubes… sino bajo el mar. Sígueme para más. #Ingenieria #ComoFunciona #CienciaCotidiana #DatosCuriosos #Tecnologia",
+      "slug": "17-palacio-cartero",
+      "titulo": "El cartero que construyó un palacio durante 33 años con piedras de su ruta (1879)",
+      "pilar": "Pilar 3",
+      "tiktok_copy": "Se tropezó con una piedra rara repartiendo cartas… y pasó 33 años construyendo un palacio. Sígueme para más. #HistoriaReal #HechosReales #DatosHistoricos #SabiasQue #Curiosidades",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -1886,10 +1886,10 @@
       "fecha": "2027-02-06",
       "dia": "Sáb",
       "semana": 8,
-      "slug": "13-consumo-preferente",
-      "titulo": "La diferencia entre «caducidad» y «consumo preferente»",
-      "pilar": "Pilar 2",
-      "tiktok_copy": "Millones de toneladas de comida en buen estado terminan en la basura por leer mal dos palabras. Sígueme para más. #DatosQueSalvan #Psicologia #SaludYCiencia #SabiasQue #Curiosidades",
+      "slug": "83-ia-mapa-mutaciones-adn-alphagenome",
+      "titulo": "La IA que calcula qué ocurre si cambias una sola letra de tu ADN entre miles de millones",
+      "pilar": "Pilar 12",
+      "tiktok_copy": "Tu ADN es un libro de miles de millones de letras, y cambiar apenas una puede desencadenar una enfermedad… o no hacer nada. Ahora una IA predice qué ocurre con cada cambio. El Atlas AlphaGenome de DeepMind analiza enormes secuencias de ADN y predice el efecto molecular de miles de millones de mutaciones de una sola letra, ahorrando años de búsqueda en laboratorio. #InteligenciaArtificial #ADN #Genetica #DeepMind #Ciencia #Medicina",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -1922,10 +1922,10 @@
       "fecha": "2027-02-07",
       "dia": "Dom",
       "semana": 8,
-      "slug": "20-guerra-emues",
-      "titulo": "La vez que el ejército australiano le declaró la guerra a unas aves… y perdió (1932)",
-      "pilar": "Pilar 3",
-      "tiktok_copy": "En 1932, Australia envió ametralladoras contra 20.000 emúes. Y las aves ganaron. Sígueme para más. #HistoriaReal #HechosReales #DatosHistoricos #SabiasQue #Curiosidades",
+      "slug": "24-tiempo-mas-rapido",
+      "titulo": "Por qué los años parecen pasar más rápido cuando creces",
+      "pilar": "Pilar 4",
+      "tiktok_copy": "Cuando eras niño, un verano parecía eterno. Hoy un año se te va en un parpadeo. Sígueme para más. #Ciencia #MitosDesmentidos #Psicologia #SabiasQue #Curiosidades",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -1958,10 +1958,10 @@
       "fecha": "2027-02-08",
       "dia": "Lun",
       "semana": 8,
-      "slug": "27-cafe-adenosina",
-      "titulo": "El café no te da energía: solo tapa el botón de cansancio",
-      "pilar": "Pilar 4",
-      "tiktok_copy": "El café no te carga la batería. Solo le pone cinta adhesiva al aviso de batería baja. Sígueme para más. #Ciencia #MitosDesmentidos #Psicologia #SabiasQue #Curiosidades",
+      "slug": "93-superman-2025-villano-descartado-brainiac",
+      "titulo": "El villano cósmico que casi sustituyó a Lex Luthor en el Superman de James Gunn",
+      "pilar": "Pilar 11",
+      "tiktok_copy": "El nuevo Superman de James Gunn logró el mayor estreno en solitario de la historia del personaje con 125 millones… pero estuvo a punto de tener un villano totalmente distinto. En etapas tempranas de preproducción consideraron seriamente a Brainiac, coleccionista de ciudades, antes de apostar por el choque personal contra el Lex Luthor de Nicholas Hoult y cerrar con 619 millones globales. #Superman #DCU #JamesGunn #Superheroes #Cine #DatosCuriosos",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -1994,10 +1994,10 @@
       "fecha": "2027-02-09",
       "dia": "Mar",
       "semana": 8,
-      "slug": "33-teleferico-merida-ingenieria",
-      "titulo": "Cómo suben cables de acero a más de 4.700 metros en el teleférico más alto del mundo (Mukumbarí, Mérida)",
+      "slug": "30-salto-angel-niebla",
+      "titulo": "Por qué el agua del Salto Ángel se convierte en niebla antes de tocar el suelo",
       "pilar": "Pilar 5",
-      "tiktok_copy": "Subir de calor tropical a nieve eterna en cuatro tramos colgando de un cable: así funciona el teleférico más alto del mundo. Sígueme para más. #Venezuela #CienciaVenezuela #Ingenieria #Naturaleza #DatosCuriosos",
+      "tiktok_copy": "La cascada más alta del planeta está en Venezuela… y es tan alta que el agua se vuelve nube a mitad de camino. Sígueme para más. #Venezuela #CienciaVenezuela #Ingenieria #Naturaleza #DatosCuriosos",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -2030,10 +2030,10 @@
       "fecha": "2027-02-10",
       "dia": "Mié",
       "semana": 9,
-      "slug": "38-ciudad-subterranea-australia",
-      "titulo": "La ciudad en Australia donde casi todos viven bajo tierra para escapar del calor (Coober Pedy)",
-      "pilar": "Pilar 6",
-      "tiktok_copy": "En este pueblo de Australia hace tanto calor que las casas, hoteles e iglesias están bajo tierra. Sígueme para más. #Geografia #CuriosidadesDelMundo #Ingenieria #Arquitectura #SabiasQue",
+      "slug": "94-supergirl-2026-contraste-taquilla-dcu",
+      "titulo": "Por qué el nuevo DCU pasó de 619 millones con Superman a 126 con Supergirl un año después",
+      "pilar": "Pilar 11",
+      "tiktok_copy": "Un solo año separó el estreno de Superman del de su prima Supergirl dentro del mismo universo… pero la taquilla se desplomó de 619 millones a apenas 126. Estrenada el 26 de junio de 2026 con Milly Alcock y Jason Momoa, Supergirl apostó por una aventura espacial más oscura justo en la semana más feroz del calendario, atrapada entre Toy Story 5, La Odisea y Spider-Man. #Supergirl #Superman #DCU #Taquilla #Cine #Superheroes",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -2066,10 +2066,10 @@
       "fecha": "2027-02-11",
       "dia": "Jue",
       "semana": 9,
-      "slug": "47-truco-culling-juegos",
-      "titulo": "El truco invisible de los videojuegos modernos: el mundo detrás de ti deja de existir",
-      "pilar": "Pilar 8",
-      "tiktok_copy": "Cada vez que juegas un mundo abierto, todo lo que está detrás de tu personaje desaparece por completo. Sígueme para más. #Videojuegos #GamingRetro #HistoriaGaming #Programacion #Curiosidades",
+      "slug": "35-autopista-edificio-japon",
+      "titulo": "El edificio de Japón que tiene una autopista atravesando sus pisos 5, 6 y 7 (Gate Tower Building, Osaka)",
+      "pilar": "Pilar 6",
+      "tiktok_copy": "En Japón no se pusieron de acuerdo entre hacer un edificio o una autopista… así que construyeron ambos en el mismo lugar. Sígueme para más. #Geografia #CuriosidadesDelMundo #Ingenieria #Arquitectura #SabiasQue",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -2102,10 +2102,10 @@
       "fecha": "2027-02-12",
       "dia": "Vie",
       "semana": 9,
-      "slug": "54-frenos-aire-gandola",
-      "titulo": "Por qué las gandolas (camiones pesados) frenan con aire… y qué pasa si pierden presión",
-      "pilar": "Pilar 9",
-      "tiktok_copy": "En una gandola de 40 toneladas, el aire no sirve para frenar… sirve para evitar que los frenos se claven solos. Sígueme para más. #Motos #Carros #MecanicaAutomotriz #Ingenieria #SeguridadVial",
+      "slug": "44-mario-nubes-arbustos",
+      "titulo": "El truco genial de Nintendo para meter Super Mario Bros. en menos memoria que una foto de hoy (1985)",
+      "pilar": "Pilar 8",
+      "tiktok_copy": "Todo Super Mario Bros. cabía en 40 kilobytes: menos que una sola foto de tu celular. ¿Cómo lo lograron? Sígueme para más. #Videojuegos #GamingRetro #HistoriaGaming #Programacion #Curiosidades",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -2138,10 +2138,10 @@
       "fecha": "2027-02-13",
       "dia": "Sáb",
       "semana": 9,
-      "slug": "57-amortiguador-rascacielos",
-      "titulo": "La bola de acero de 660 toneladas colgada dentro de un rascacielos para que no se caiga (Taipei 101)",
-      "pilar": "Pilar 10",
-      "tiktok_copy": "Dentro de uno de los rascacielos más altos del mundo cuelga una esfera de acero de 660 toneladas… para que el viento no lo tumbe. Sígueme para más. #Arquitectura #IngenieriaCivil #Ciencia #SabiasQue #Maravillas",
+      "slug": "51-diferencial-carro",
+      "titulo": "El engranaje genial que permite que tu carro doble sin patinar (el diferencial)",
+      "pilar": "Pilar 9",
+      "tiktok_copy": "Cuando doblas una esquina en tu carro, las ruedas de afuera giran más rápido que las de adentro. ¿Cómo no se rompe el eje? Sígueme para más. #Motos #Carros #MecanicaAutomotriz #Ingenieria #SeguridadVial",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -2174,10 +2174,10 @@
       "fecha": "2027-02-14",
       "dia": "Dom",
       "semana": 9,
-      "slug": "07-pantallas-rgb",
-      "titulo": "Tu pantalla no tiene color amarillo (te está engañando el ojo)",
+      "slug": "04-airbag-30ms",
+      "titulo": "Cómo se infla un airbag más rápido que un parpadeo",
       "pilar": "Pilar 1",
-      "tiktok_copy": "Mira esta pantalla: no existe ni un solo píxel amarillo aquí, y aun así lo ves. Sígueme para más. #Ingenieria #ComoFunciona #CienciaCotidiana #DatosCuriosos #Tecnologia",
+      "tiktok_copy": "Un parpadeo dura 300 milisegundos. Un airbag se infla en diez veces menos. Sígueme para más. #Ingenieria #ComoFunciona #CienciaCotidiana #DatosCuriosos #Tecnologia",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -2210,10 +2210,10 @@
       "fecha": "2027-02-15",
       "dia": "Lun",
       "semana": 9,
-      "slug": "14-quemaduras-hielo",
-      "titulo": "Por qué nunca debes poner hielo ni pasta dental en una quemadura",
+      "slug": "11-detectar-acv",
+      "titulo": "La prueba de 10 segundos que puede salvar a alguien de un derrame",
       "pilar": "Pilar 2",
-      "tiktok_copy": "Si te quemas cocinando y corres por hielo, estás empeorando la herida. Sígueme para más. #DatosQueSalvan #Psicologia #SaludYCiencia #SabiasQue #Curiosidades",
+      "tiktok_copy": "Si ves a alguien confundido de repente, hazle estas tres pruebas en 10 segundos. Sígueme para más. #DatosQueSalvan #Psicologia #SaludYCiencia #SabiasQue #Curiosidades",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -2246,10 +2246,10 @@
       "fecha": "2027-02-16",
       "dia": "Mar",
       "semana": 9,
-      "slug": "21-semmelweis-manos",
-      "titulo": "El médico al que llamaron loco por pedir que se lavaran las manos (1847)",
+      "slug": "18-agloe-pueblo-falso",
+      "titulo": "La ciudad falsa que inventaron para atrapar copiones… y se volvió real (1930s)",
       "pilar": "Pilar 3",
-      "tiktok_copy": "En 1847, un médico descubrió cómo evitar miles de muertes… y sus colegas lo expulsaron. Sígueme para más. #HistoriaReal #HechosReales #DatosHistoricos #SabiasQue #Curiosidades",
+      "tiktok_copy": "Dos cartógrafos inventaron un pueblo falso en un mapa. Años después, alguien construyó una tienda ahí. Sígueme para más. #HistoriaReal #HechosReales #DatosHistoricos #SabiasQue #Curiosidades",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -2282,10 +2282,10 @@
       "fecha": "2027-02-17",
       "dia": "Mié",
       "semana": 10,
-      "slug": "28-precios-vuelos",
-      "titulo": "Por qué el mismo boleto de avión cambia de precio 4 veces al día",
+      "slug": "25-sesgo-superviviente",
+      "titulo": "Por qué reforzaron las partes SIN balas de los aviones (sesgo del superviviente)",
       "pilar": "Pilar 4",
-      "tiktok_copy": "Dos personas sentadas lado a lado en el mismo avión casi nunca pagaron lo mismo. Sígueme para más. #Ciencia #MitosDesmentidos #Psicologia #SabiasQue #Curiosidades",
+      "tiktok_copy": "En la guerra querían blindar donde los aviones tenían más agujeros… y un matemático dijo: haz lo contrario. Sígueme para más. #Ciencia #MitosDesmentidos #Psicologia #SabiasQue #Curiosidades",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -2318,10 +2318,10 @@
       "fecha": "2027-02-18",
       "dia": "Jue",
       "semana": 10,
-      "slug": "34-puente-maracaibo-ingenieria",
-      "titulo": "Cómo construyeron un puente de casi 9 kilómetros sobre el Lago de Maracaibo (1962)",
+      "slug": "31-bisturi-diamante-venezuela",
+      "titulo": "El venezolano que inventó el bisturí de diamante que hoy usan cirujanos y científicos del mundo (Humberto Fernández-Morán)",
       "pilar": "Pilar 5",
-      "tiktok_copy": "En 1962 levantaron en Venezuela uno de los puentes de concreto más largos y audaces del planeta. Sígueme para más. #Venezuela #CienciaVenezuela #Ingenieria #Naturaleza #DatosCuriosos",
+      "tiktok_copy": "Uno de los instrumentos más afilados de la ciencia moderna no salió de Europa ni de Japón… lo inventó un venezolano. Sígueme para más. #Venezuela #CienciaVenezuela #Ingenieria #Naturaleza #DatosCuriosos",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -2354,10 +2354,10 @@
       "fecha": "2027-02-19",
       "dia": "Vie",
       "semana": 10,
-      "slug": "39-aeropuerto-playa-escocia",
-      "titulo": "El único aeropuerto comercial del mundo donde la pista desaparece bajo el mar dos veces al día (Barra, Escocia)",
+      "slug": "36-boveda-semillas-svalbard",
+      "titulo": "La bóveda subterránea en el Ártico que guarda las semillas de toda la humanidad (Svalbard, Noruega)",
       "pilar": "Pilar 6",
-      "tiktok_copy": "En Escocia hay un aeropuerto oficial donde los vuelos dependen de cuándo sube la marea… porque la pista es una playa. Sígueme para más. #Geografia #CuriosidadesDelMundo #Ingenieria #Arquitectura #SabiasQue",
+      "tiktok_copy": "A mil kilómetros del Polo Norte existe una caja fuerte bajo hielo con el respaldo de toda la comida del planeta. Sígueme para más. #Geografia #CuriosidadesDelMundo #Ingenieria #Arquitectura #SabiasQue",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -2390,10 +2390,10 @@
       "fecha": "2027-02-20",
       "dia": "Sáb",
       "semana": 10,
-      "slug": "48-tetris-historia-real",
-      "titulo": "El ingeniero soviético que creó Tetris en su tiempo libre… y casi nadie cobró por él al inicio (1984)",
+      "slug": "45-niebla-silent-hill",
+      "titulo": "La famosa niebla de Silent Hill no era para dar miedo… era para ocultar una limitación técnica (1999)",
       "pilar": "Pilar 8",
-      "tiktok_copy": "Uno de los videojuegos más vendidos de la historia nació en una oficina soviética… y su creador no ganó un dólar durante años. Sígueme para más. #Videojuegos #GamingRetro #HistoriaGaming #Programacion #Curiosidades",
+      "tiktok_copy": "La niebla más aterradora de los videojuegos no nació para asustarte… nació porque la consola no podía con el mapa. Sígueme para más. #Videojuegos #GamingRetro #HistoriaGaming #Programacion #Curiosidades",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -2426,10 +2426,10 @@
       "fecha": "2027-02-21",
       "dia": "Dom",
       "semana": 10,
-      "slug": "55-puntos-ciegos-gandola",
-      "titulo": "Los 4 puntos ciegos mortales de una gandola (y la regla de los espejos para sobrevivir)",
+      "slug": "52-frenos-abs-carro",
+      "titulo": "Por qué los frenos ABS hacen vibrar el pedal (y por qué nunca debes soltarlo)",
       "pilar": "Pilar 9",
-      "tiktok_copy": "Si manejas al lado de una gandola y no ves al chofer en su espejo… para él eres completamente invisible. Sígueme para más. #Motos #Carros #MecanicaAutomotriz #Ingenieria #SeguridadVial",
+      "tiktok_copy": "Si frenas de emergencia y sientes el pedal temblando fuerte, no está roto: está intentando salvarte la vida. Sígueme para más. #Motos #Carros #MecanicaAutomotriz #Ingenieria #SeguridadVial",
       "platforms": {
         "instagram": {
           "hora": "13:30",
@@ -2462,6 +2462,942 @@
       "fecha": "2027-02-22",
       "dia": "Lun",
       "semana": 10,
+      "slug": "05-barcos-acero",
+      "titulo": "Por qué un barco de 200.000 toneladas de acero no se hunde",
+      "pilar": "Pilar 1",
+      "tiktok_copy": "Tiras un tornillo de acero al mar y se hunde. Tiras un crucero entero y flota. Sígueme para más. #Ingenieria #ComoFunciona #CienciaCotidiana #DatosCuriosos #Tecnologia",
+      "platforms": {
+        "instagram": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "facebook": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "youtube": {
+          "hora": "18:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "tiktok": {
+          "hora": "20:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "orden": 70,
+      "fecha": "2027-02-23",
+      "dia": "Mar",
+      "semana": 10,
+      "slug": "12-efecto-senuelo",
+      "titulo": "Por qué existe el vaso mediano en el cine (efecto señuelo)",
+      "pilar": "Pilar 2",
+      "tiktok_copy": "El tamaño mediano en el cine no está hecho para que lo compres: existe para manipularte. Sígueme para más. #DatosQueSalvan #Psicologia #SaludYCiencia #SabiasQue #Curiosidades",
+      "platforms": {
+        "instagram": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "facebook": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "youtube": {
+          "hora": "18:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "tiktok": {
+          "hora": "20:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "orden": 71,
+      "fecha": "2027-02-24",
+      "dia": "Mié",
+      "semana": 11,
+      "slug": "19-error-nasa-marte",
+      "titulo": "La sonda de 125 millones que la NASA perdió por confundir libras y newtons (1999)",
+      "pilar": "Pilar 3",
+      "tiktok_copy": "En 1999 la NASA estrelló una nave de 125 millones en Marte por una conversión de escuela. Sígueme para más. #HistoriaReal #HechosReales #DatosHistoricos #SabiasQue #Curiosidades",
+      "platforms": {
+        "instagram": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "facebook": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "youtube": {
+          "hora": "18:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "tiktok": {
+          "hora": "20:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "orden": 72,
+      "fecha": "2027-02-25",
+      "dia": "Jue",
+      "semana": 11,
+      "slug": "26-antibioticos-virus",
+      "titulo": "Por qué tomar antibióticos para un resfriado crea superbacterias",
+      "pilar": "Pilar 4",
+      "tiktok_copy": "Tomar antibióticos para un resfriado viral es como dispararle a un fantasma… y entrenar al enemigo. Sígueme para más. #Ciencia #MitosDesmentidos #Psicologia #SabiasQue #Curiosidades",
+      "platforms": {
+        "instagram": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "facebook": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "youtube": {
+          "hora": "18:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "tiktok": {
+          "hora": "20:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "orden": 73,
+      "fecha": "2027-02-26",
+      "dia": "Vie",
+      "semana": 11,
+      "slug": "32-cueva-guacharo-ecolocalizacion",
+      "titulo": "El pájaro venezolano que navega en oscuridad total usando sonar como un murciélago (El Guácharo)",
+      "pilar": "Pilar 5",
+      "tiktok_copy": "En una cueva de Venezuela vive un pájaro que vuela en oscuridad total usando sonar… como un submarino. Sígueme para más. #Venezuela #CienciaVenezuela #Ingenieria #Naturaleza #DatosCuriosos",
+      "platforms": {
+        "instagram": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "facebook": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "youtube": {
+          "hora": "18:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "tiktok": {
+          "hora": "20:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "orden": 74,
+      "fecha": "2027-02-27",
+      "dia": "Sáb",
+      "semana": 11,
+      "slug": "37-isla-faisanes-frontera",
+      "titulo": "La isla entre España y Francia que cambia de país cada 6 meses (Isla de los Faisanes)",
+      "pilar": "Pilar 6",
+      "tiktok_copy": "Existe una pequeña isla en Europa que durante seis meses es España… y los otros seis es Francia. Sígueme para más. #Geografia #CuriosidadesDelMundo #Ingenieria #Arquitectura #SabiasQue",
+      "platforms": {
+        "instagram": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "facebook": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "youtube": {
+          "hora": "18:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "tiktok": {
+          "hora": "20:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "orden": 75,
+      "fecha": "2027-02-28",
+      "dia": "Dom",
+      "semana": 11,
+      "slug": "46-space-invaders-velocidad",
+      "titulo": "Por qué Space Invaders se aceleraba mientras matabas enemigos (fue un accidente de hardware, 1978)",
+      "pilar": "Pilar 8",
+      "tiktok_copy": "La primera curva de dificultad en los videojuegos no fue programada… fue un procesador que se quedó sin aire. Sígueme para más. #Videojuegos #GamingRetro #HistoriaGaming #Programacion #Curiosidades",
+      "platforms": {
+        "instagram": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "facebook": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "youtube": {
+          "hora": "18:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "tiktok": {
+          "hora": "20:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "orden": 76,
+      "fecha": "2027-03-01",
+      "dia": "Lun",
+      "semana": 11,
+      "slug": "53-turbo-motor-carro",
+      "titulo": "Cómo un turbo saca más potencia usando el humo que tu motor iba a botar",
+      "pilar": "Pilar 9",
+      "tiktok_copy": "Un turbo no crea potencia de la nada: recicla el gas caliente que tu carro estaba a punto de desperdiciar. Sígueme para más. #Motos #Carros #MecanicaAutomotriz #Ingenieria #SeguridadVial",
+      "platforms": {
+        "instagram": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "facebook": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "youtube": {
+          "hora": "18:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "tiktok": {
+          "hora": "20:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "orden": 77,
+      "fecha": "2027-03-02",
+      "dia": "Mar",
+      "semana": 11,
+      "slug": "56-ventanas-avion-redondas",
+      "titulo": "Por qué las ventanas de los aviones son redondas y no cuadradas (la lección fatal de 1954)",
+      "pilar": "Pilar 10",
+      "tiktok_copy": "Las ventanas de los aviones no son redondas por estética: cuando eran cuadradas, los aviones se partían en el aire. Sígueme para más. #Arquitectura #IngenieriaCivil #Ciencia #SabiasQue #Maravillas",
+      "platforms": {
+        "instagram": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "facebook": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "youtube": {
+          "hora": "18:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "tiktok": {
+          "hora": "20:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "orden": 78,
+      "fecha": "2027-03-03",
+      "dia": "Mié",
+      "semana": 12,
+      "slug": "06-cables-submarinos",
+      "titulo": "Tu WhatsApp no viaja por satélite, cruza el fondo del océano",
+      "pilar": "Pilar 1",
+      "tiktok_copy": "Casi nadie sabe que el 99% de internet no está en las nubes… sino bajo el mar. Sígueme para más. #Ingenieria #ComoFunciona #CienciaCotidiana #DatosCuriosos #Tecnologia",
+      "platforms": {
+        "instagram": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "facebook": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "youtube": {
+          "hora": "18:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "tiktok": {
+          "hora": "20:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "orden": 79,
+      "fecha": "2027-03-04",
+      "dia": "Jue",
+      "semana": 12,
+      "slug": "13-consumo-preferente",
+      "titulo": "La diferencia entre «caducidad» y «consumo preferente»",
+      "pilar": "Pilar 2",
+      "tiktok_copy": "Millones de toneladas de comida en buen estado terminan en la basura por leer mal dos palabras. Sígueme para más. #DatosQueSalvan #Psicologia #SaludYCiencia #SabiasQue #Curiosidades",
+      "platforms": {
+        "instagram": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "facebook": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "youtube": {
+          "hora": "18:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "tiktok": {
+          "hora": "20:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "orden": 80,
+      "fecha": "2027-03-05",
+      "dia": "Vie",
+      "semana": 12,
+      "slug": "20-guerra-emues",
+      "titulo": "La vez que el ejército australiano le declaró la guerra a unas aves… y perdió (1932)",
+      "pilar": "Pilar 3",
+      "tiktok_copy": "En 1932, Australia envió ametralladoras contra 20.000 emúes. Y las aves ganaron. Sígueme para más. #HistoriaReal #HechosReales #DatosHistoricos #SabiasQue #Curiosidades",
+      "platforms": {
+        "instagram": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "facebook": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "youtube": {
+          "hora": "18:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "tiktok": {
+          "hora": "20:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "orden": 81,
+      "fecha": "2027-03-06",
+      "dia": "Sáb",
+      "semana": 12,
+      "slug": "27-cafe-adenosina",
+      "titulo": "El café no te da energía: solo tapa el botón de cansancio",
+      "pilar": "Pilar 4",
+      "tiktok_copy": "El café no te carga la batería. Solo le pone cinta adhesiva al aviso de batería baja. Sígueme para más. #Ciencia #MitosDesmentidos #Psicologia #SabiasQue #Curiosidades",
+      "platforms": {
+        "instagram": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "facebook": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "youtube": {
+          "hora": "18:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "tiktok": {
+          "hora": "20:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "orden": 82,
+      "fecha": "2027-03-07",
+      "dia": "Dom",
+      "semana": 12,
+      "slug": "33-teleferico-merida-ingenieria",
+      "titulo": "Cómo suben cables de acero a más de 4.700 metros en el teleférico más alto del mundo (Mukumbarí, Mérida)",
+      "pilar": "Pilar 5",
+      "tiktok_copy": "Subir de calor tropical a nieve eterna en cuatro tramos colgando de un cable: así funciona el teleférico más alto del mundo. Sígueme para más. #Venezuela #CienciaVenezuela #Ingenieria #Naturaleza #DatosCuriosos",
+      "platforms": {
+        "instagram": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "facebook": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "youtube": {
+          "hora": "18:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "tiktok": {
+          "hora": "20:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "orden": 83,
+      "fecha": "2027-03-08",
+      "dia": "Lun",
+      "semana": 12,
+      "slug": "38-ciudad-subterranea-australia",
+      "titulo": "La ciudad en Australia donde casi todos viven bajo tierra para escapar del calor (Coober Pedy)",
+      "pilar": "Pilar 6",
+      "tiktok_copy": "En este pueblo de Australia hace tanto calor que las casas, hoteles e iglesias están bajo tierra. Sígueme para más. #Geografia #CuriosidadesDelMundo #Ingenieria #Arquitectura #SabiasQue",
+      "platforms": {
+        "instagram": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "facebook": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "youtube": {
+          "hora": "18:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "tiktok": {
+          "hora": "20:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "orden": 84,
+      "fecha": "2027-03-09",
+      "dia": "Mar",
+      "semana": 12,
+      "slug": "47-truco-culling-juegos",
+      "titulo": "El truco invisible de los videojuegos modernos: el mundo detrás de ti deja de existir",
+      "pilar": "Pilar 8",
+      "tiktok_copy": "Cada vez que juegas un mundo abierto, todo lo que está detrás de tu personaje desaparece por completo. Sígueme para más. #Videojuegos #GamingRetro #HistoriaGaming #Programacion #Curiosidades",
+      "platforms": {
+        "instagram": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "facebook": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "youtube": {
+          "hora": "18:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "tiktok": {
+          "hora": "20:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "orden": 85,
+      "fecha": "2027-03-10",
+      "dia": "Mié",
+      "semana": 13,
+      "slug": "54-frenos-aire-gandola",
+      "titulo": "Por qué las gandolas (camiones pesados) frenan con aire… y qué pasa si pierden presión",
+      "pilar": "Pilar 9",
+      "tiktok_copy": "En una gandola de 40 toneladas, el aire no sirve para frenar… sirve para evitar que los frenos se claven solos. Sígueme para más. #Motos #Carros #MecanicaAutomotriz #Ingenieria #SeguridadVial",
+      "platforms": {
+        "instagram": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "facebook": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "youtube": {
+          "hora": "18:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "tiktok": {
+          "hora": "20:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "orden": 86,
+      "fecha": "2027-03-11",
+      "dia": "Jue",
+      "semana": 13,
+      "slug": "57-amortiguador-rascacielos",
+      "titulo": "La bola de acero de 660 toneladas colgada dentro de un rascacielos para que no se caiga (Taipei 101)",
+      "pilar": "Pilar 10",
+      "tiktok_copy": "Dentro de uno de los rascacielos más altos del mundo cuelga una esfera de acero de 660 toneladas… para que el viento no lo tumbe. Sígueme para más. #Arquitectura #IngenieriaCivil #Ciencia #SabiasQue #Maravillas",
+      "platforms": {
+        "instagram": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "facebook": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "youtube": {
+          "hora": "18:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "tiktok": {
+          "hora": "20:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "orden": 87,
+      "fecha": "2027-03-12",
+      "dia": "Vie",
+      "semana": 13,
+      "slug": "07-pantallas-rgb",
+      "titulo": "Tu pantalla no tiene color amarillo (te está engañando el ojo)",
+      "pilar": "Pilar 1",
+      "tiktok_copy": "Mira esta pantalla: no existe ni un solo píxel amarillo aquí, y aun así lo ves. Sígueme para más. #Ingenieria #ComoFunciona #CienciaCotidiana #DatosCuriosos #Tecnologia",
+      "platforms": {
+        "instagram": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "facebook": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "youtube": {
+          "hora": "18:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "tiktok": {
+          "hora": "20:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "orden": 88,
+      "fecha": "2027-03-13",
+      "dia": "Sáb",
+      "semana": 13,
+      "slug": "14-quemaduras-hielo",
+      "titulo": "Por qué nunca debes poner hielo ni pasta dental en una quemadura",
+      "pilar": "Pilar 2",
+      "tiktok_copy": "Si te quemas cocinando y corres por hielo, estás empeorando la herida. Sígueme para más. #DatosQueSalvan #Psicologia #SaludYCiencia #SabiasQue #Curiosidades",
+      "platforms": {
+        "instagram": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "facebook": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "youtube": {
+          "hora": "18:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "tiktok": {
+          "hora": "20:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "orden": 89,
+      "fecha": "2027-03-14",
+      "dia": "Dom",
+      "semana": 13,
+      "slug": "21-semmelweis-manos",
+      "titulo": "El médico al que llamaron loco por pedir que se lavaran las manos (1847)",
+      "pilar": "Pilar 3",
+      "tiktok_copy": "En 1847, un médico descubrió cómo evitar miles de muertes… y sus colegas lo expulsaron. Sígueme para más. #HistoriaReal #HechosReales #DatosHistoricos #SabiasQue #Curiosidades",
+      "platforms": {
+        "instagram": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "facebook": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "youtube": {
+          "hora": "18:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "tiktok": {
+          "hora": "20:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "orden": 90,
+      "fecha": "2027-03-15",
+      "dia": "Lun",
+      "semana": 13,
+      "slug": "28-precios-vuelos",
+      "titulo": "Por qué el mismo boleto de avión cambia de precio 4 veces al día",
+      "pilar": "Pilar 4",
+      "tiktok_copy": "Dos personas sentadas lado a lado en el mismo avión casi nunca pagaron lo mismo. Sígueme para más. #Ciencia #MitosDesmentidos #Psicologia #SabiasQue #Curiosidades",
+      "platforms": {
+        "instagram": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "facebook": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "youtube": {
+          "hora": "18:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "tiktok": {
+          "hora": "20:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "orden": 91,
+      "fecha": "2027-03-16",
+      "dia": "Mar",
+      "semana": 13,
+      "slug": "34-puente-maracaibo-ingenieria",
+      "titulo": "Cómo construyeron un puente de casi 9 kilómetros sobre el Lago de Maracaibo (1962)",
+      "pilar": "Pilar 5",
+      "tiktok_copy": "En 1962 levantaron en Venezuela uno de los puentes de concreto más largos y audaces del planeta. Sígueme para más. #Venezuela #CienciaVenezuela #Ingenieria #Naturaleza #DatosCuriosos",
+      "platforms": {
+        "instagram": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "facebook": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "youtube": {
+          "hora": "18:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "tiktok": {
+          "hora": "20:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "orden": 92,
+      "fecha": "2027-03-17",
+      "dia": "Mié",
+      "semana": 14,
+      "slug": "39-aeropuerto-playa-escocia",
+      "titulo": "El único aeropuerto comercial del mundo donde la pista desaparece bajo el mar dos veces al día (Barra, Escocia)",
+      "pilar": "Pilar 6",
+      "tiktok_copy": "En Escocia hay un aeropuerto oficial donde los vuelos dependen de cuándo sube la marea… porque la pista es una playa. Sígueme para más. #Geografia #CuriosidadesDelMundo #Ingenieria #Arquitectura #SabiasQue",
+      "platforms": {
+        "instagram": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "facebook": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "youtube": {
+          "hora": "18:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "tiktok": {
+          "hora": "20:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "orden": 93,
+      "fecha": "2027-03-18",
+      "dia": "Jue",
+      "semana": 14,
+      "slug": "48-tetris-historia-real",
+      "titulo": "El ingeniero soviético que creó Tetris en su tiempo libre… y casi nadie cobró por él al inicio (1984)",
+      "pilar": "Pilar 8",
+      "tiktok_copy": "Uno de los videojuegos más vendidos de la historia nació en una oficina soviética… y su creador no ganó un dólar durante años. Sígueme para más. #Videojuegos #GamingRetro #HistoriaGaming #Programacion #Curiosidades",
+      "platforms": {
+        "instagram": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "facebook": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "youtube": {
+          "hora": "18:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "tiktok": {
+          "hora": "20:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "orden": 94,
+      "fecha": "2027-03-19",
+      "dia": "Vie",
+      "semana": 14,
+      "slug": "55-puntos-ciegos-gandola",
+      "titulo": "Los 4 puntos ciegos mortales de una gandola (y la regla de los espejos para sobrevivir)",
+      "pilar": "Pilar 9",
+      "tiktok_copy": "Si manejas al lado de una gandola y no ves al chofer en su espejo… para él eres completamente invisible. Sígueme para más. #Motos #Carros #MecanicaAutomotriz #Ingenieria #SeguridadVial",
+      "platforms": {
+        "instagram": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "facebook": {
+          "hora": "13:30",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "youtube": {
+          "hora": "18:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        },
+        "tiktok": {
+          "hora": "20:00",
+          "status": "PENDIENTE",
+          "published_at": "",
+          "url": ""
+        }
+      }
+    },
+    {
+      "orden": 95,
+      "fecha": "2027-03-20",
+      "dia": "Sáb",
+      "semana": 14,
       "slug": "58-hormigon-romano",
       "titulo": "Por qué los muelles romanos de hace 2.000 años son más fuertes hoy que el concreto moderno",
       "pilar": "Pilar 10",
