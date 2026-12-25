@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-25T04:03:06-04:00",
+  "updated_at": "2026-12-25T16:47:20-04:00",
   "timezone_offset": "-04:00",
   "total_videos": 95,
   "summary": {
-    "PUBLICADO": 27,
+    "PUBLICADO": 29,
     "BORRADOR": 9,
-    "PENDIENTE": 344,
+    "PENDIENTE": 342,
     "ERROR": 0
   },
   "items": [
@@ -345,15 +345,15 @@
       "platforms": {
         "instagram": {
           "hora": "13:30",
-          "status": "PENDIENTE",
-          "published_at": "",
-          "url": ""
+          "status": "PUBLICADO",
+          "published_at": "2026-12-25T16:46:44-04:00",
+          "url": "https://www.instagram.com/reel/DhYqvtEv7ee/"
         },
         "facebook": {
           "hora": "13:30",
-          "status": "PENDIENTE",
-          "published_at": "",
-          "url": ""
+          "status": "PUBLICADO",
+          "published_at": "2026-12-25T16:47:19-04:00",
+          "url": "https://www.facebook.com/reel/3692087734288898/"
         },
         "youtube": {
           "hora": "18:00",
